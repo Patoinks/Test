@@ -2,7 +2,7 @@
 
 Hourly scanner restricted to public companies exposed by the **OKX EEA TradFi / Stock Perpetual API universe**.
 
-**Last scan:** 2026-11-29 10:38 UTC  
+**Last scan:** 2026-11-29 19:23 UTC  
 **Availability scope:** user-confirmed OKX EEA Stock Futures / X-Perp  
 **OKX stock/ETF markets in configured universe:** 72  
 **Public companies analysed:** 55  
@@ -225,8 +225,8 @@ Price/target uses the underlying Yahoo Finance share quote, not the OKX derivati
 | Alphabet Inc. | `GOOGL` | 7.2 | 7.0 | 33.3% | 18.0 | -23.8% | 27.4% | -0.0% | **5** | **30** |
 | Amazon.com, Inc. | `AMZN` | 3.4 | 3.7 | 13.1% | 23.3 | -16.6% | 15.8% | -1.3% | **0** | **30** |
 | Intel Corporation | `INTC` | 5.1 | 5.3 | 10.3% | 32.1 | 20.4% | 11.9% | 0.3% | **5** | **28** |
-| BitMine Immersion Technologies, | `BMNR` | 69.7 | 67.5 | -216.3% | 14.8 | 105.7% | 197.6% | -1.2% | **25** | **25** |
 | Strategy Inc | `MSTR` | 70.1 | 97.8 | -1100.1% | 4.7 | 417.1% | 3.1% | -9.3% | **25** | **25** |
+| BitMine Immersion Technologies, | `BMNR` | 69.7 | 67.5 | -216.3% | 14.8 | 105.7% | 197.6% | -1.2% | **25** | **25** |
 | Applied Optoelectronics, Inc. | `AAOI` | 5.0 | 4.6 | -6.8% | 12.2 | 383.4% | 135.1% | -35.3% | **10** | **25** |
 | Hyperliquid Strategies Inc | `PURR` | 99.5 | 87.8 | 6252.0% | 38.0 | -79.8% | 22.8% | — | **0** | **25** |
 
