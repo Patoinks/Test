@@ -2,7 +2,7 @@
 
 Hourly scanner restricted to public companies exposed by the **OKX EEA TradFi / Stock Perpetual API universe**.
 
-**Last scan:** 2026-11-29 19:23 UTC  
+**Last scan:** 2026-11-30 01:59 UTC  
 **Availability scope:** user-confirmed OKX EEA Stock Futures / X-Perp  
 **OKX stock/ETF markets in configured universe:** 72  
 **Public companies analysed:** 55  
@@ -102,7 +102,7 @@ Weighted score: **70% fundamental + 30% P/E trend**.
 | 4 | Credo Technology Group Holding  | `CRDO` | 37.9 | 11.9 | -68.6% | 53.9% | 55.0% | decelerating | **100** | **CORE** |
 | 5 | AXT Inc | `AXT` | 64.9 | 14.3 | -78.0% | 116.3% | 111.5% | decelerating | **100** | **CORE** |
 | 6 | Coherent Corp. | `COHR` | 40.6 | 14.2 | -65.0% | 51.8% | 38.8% | decelerating | **100** | **CORE** |
-| 7 | Bloom Energy Corporation | `BE` | 98.8 | 30.4 | -69.2% | 63.8% | 58.8% | decelerating | **96** | **CORE** |
+| 7 | Bloom Energy Corporation | `BE` | 92.6 | 30.4 | -67.1% | 63.8% | 58.8% | decelerating | **96** | **CORE** |
 | 8 | Oracle Corporation | `ORCL` | 16.3 | 9.7 | -40.5% | 35.7% | 45.7% | accelerating | **95** | **CORE** |
 | 9 | Arm Holdings plc | `ARM` | 197.2 | 55.6 | -71.8% | 36.5% | 37.3% | accelerating | **95** | **CORE** |
 | 10 | Sandisk Corporation | `SNDK` | 5.5 | 2.4 | -56.3% | 25.7% | 23.4% | decelerating | **90** | **CORE** |
@@ -149,15 +149,15 @@ Weighted score: **70% fundamental + 30% P/E trend**.
 | 2 | Sandisk Corporation | `SNDK` | 85.36 | 244.96 | **187.0%** | 24 | USD |
 | 3 | Strategy Inc | `MSTR` | 81.62 | 233.27 | **185.8%** | 15 | USD |
 | 4 | Applied Optoelectronics, Inc. | `AAOI` | 40.90 | 109.00 | **166.5%** | 5 | USD |
-| 5 | SK hynix | `SKHYNIX` | 1110000.00 | 2957152.20 | **166.4%** | 39 | KRW |
-| 6 | CoreWeave, Inc. | `CRWV` | 44.15 | 114.45 | **159.2%** | 38 | USD |
-| 7 | Nebius Group N.V. | `NBIS` | 89.46 | 231.60 | **158.9%** | 20 | USD |
-| 8 | SamsungElec | `SAMSUNG` | 179100.00 | 455166.66 | **154.1%** | 36 | KRW |
+| 5 | CoreWeave, Inc. | `CRWV` | 44.15 | 114.45 | **159.2%** | 38 | USD |
+| 6 | Nebius Group N.V. | `NBIS` | 89.46 | 231.60 | **158.9%** | 20 | USD |
+| 7 | SK hynix | `SKHYNIX` | 1173000.00 | 2957152.20 | **152.1%** | 39 | KRW |
+| 8 | SamsungElec | `SAMSUNG` | 184100.00 | 455166.66 | **147.2%** | 36 | KRW |
 | 9 | Micron Technology, Inc. | `MU` | 646.95 | 1529.69 | **136.4%** | 45 | USD |
 | 10 | Credo Technology Group Holding  | `CRDO` | 115.57 | 269.05 | **132.8%** | 19 | USD |
 | 11 | AXT Inc | `AXT` | 36.37 | 82.77 | **127.6%** | 7 | USD |
-| 12 | SOFTBANK GROUP CORP | `SOFTBANK` | 2984.50 | 6667.36 | **123.4%** | 18 | JPY |
-| 13 | Cerebras Systems Inc. | `CBRS` | 94.24 | 210.18 | **123.0%** | 11 | USD |
+| 12 | Cerebras Systems Inc. | `CBRS` | 94.24 | 210.18 | **123.0%** | 11 | USD |
+| 13 | SOFTBANK GROUP CORP | `SOFTBANK` | 3015.00 | 6667.36 | **121.1%** | 18 | JPY |
 | 14 | Oracle Corporation | `ORCL` | 107.13 | 236.18 | **120.5%** | 40 | USD |
 | 15 | IonQ, Inc. | `IONQ` | 24.97 | 54.27 | **117.4%** | 14 | USD |
 
@@ -197,8 +197,8 @@ Price/target uses the underlying Yahoo Finance share quote, not the OKX derivati
 | IonQ, Inc. | `IONQ` | 30.4 | 26.1 | -306.3% | -17.6 | -41.0% | 71.2% | -1.0% | **0** | **75 WATCH** |
 | Cerebras Systems Inc. | `CBRS` | 30.3 | 22.5 | -99.3% | 50.7 | 543.0% | 214.4% | — | **0** | **71 WATCH** |
 | Oracle Corporation | `ORCL` | 4.7 | 6.4 | 34.3% | 9.7 | 35.7% | 45.7% | -13.7% | **70 WATCH** | **10** |
+| XIAOMI-W | `XIAOMI` | 1.6 | 1.5 | 3.3% | 18.3 | 39.3% | 15.8% | -5.3% | **70 WATCH** | **10** |
 | Micron Technology, Inc. | `MU` | 5.5 | 5.2 | 74.6% | 3.2 | 17.1% | 14.9% | 4.0% | **70 CORE** | **30** |
-| XIAOMI-W | `XIAOMI` | 1.7 | 1.5 | 3.3% | 19.1 | 39.3% | 15.8% | -5.0% | **70 WATCH** | **10** |
 | Microsoft Corporation | `MSFT` | 10.6 | 10.8 | 47.1% | 20.4 | 21.0% | 20.7% | 0.1% | **69 WATCH** | **3** |
 | Adobe Inc. | `ADBE` | 3.5 | 3.6 | 36.3% | 8.6 | 12.0% | 9.1% | 10.2% | **65 WATCH** | **30** |
 | Coherent Corp. | `COHR` | 5.6 | 5.9 | 14.1% | 14.2 | 51.8% | 38.8% | -3.8% | **60 WATCH** | **35** |
@@ -210,18 +210,18 @@ Price/target uses the underlying Yahoo Finance share quote, not the OKX derivati
 | Fluence Energy, Inc. | `FLNC` | 0.4 | 0.4 | -14.8% | -9.8 | 86.7% | 24.3% | -47.4% | **0** | **50** |
 | Palantir Technologies Inc. | `PLTR` | 56.9 | 55.5 | 45.6% | 67.7 | 49.3% | 54.1% | 0.6% | **45** | **48** |
 | Bloom Energy Corporation | `BE` | 12.6 | 12.7 | 14.3% | 30.4 | 63.8% | 58.8% | -0.0% | **45** | **35** |
-| SamsungElec | `SAMSUNG` | 2.0 | 1.6 | 46.1% | 2.3 | 62.9% | 41.1% | 10.1% | **45** | **10** |
+| SamsungElec | `SAMSUNG` | 2.0 | 1.6 | 46.1% | 2.4 | 62.9% | 41.1% | 9.9% | **45** | **10** |
 | Super Micro Computer, Inc. | `SMCI` | 0.3 | 0.4 | 8.3% | 3.4 | 6.5% | 11.3% | -52.3% | **35** | **45** |
-| Dell Technologies Inc. | `DELL` | 1.1 | 1.3 | 11.2% | 10.4 | 7.6% | 21.2% | -0.2% | **30** | **45** |
+| Dell Technologies Inc. | `DELL` | 1.1 | 1.3 | 11.2% | 9.2 | 7.6% | 21.2% | -0.2% | **30** | **45** |
 | Arm Holdings plc | `ARM` | 33.6 | 33.0 | 17.0% | 55.6 | 36.5% | 37.3% | 0.6% | **43** | **33** |
 | Circle Internet Group, Inc. | `CRCL` | 4.2 | 3.6 | 11.3% | 34.8 | 3.6% | 24.2% | 2.1% | **20** | **43** |
 | Nebius Group N.V. | `NBIS` | 12.0 | 15.9 | -18.7% | -29.4 | -1706.3% | 289.8% | -77.8% | **0** | **40** |
 | CoreWeave, Inc. | `CRWV` | 2.5 | 8.8 | -0.5% | -24.8 | 24.0% | 106.9% | -80.0% | **0** | **40** |
-| SOFTBANK GROUP CORP | `SOFTBANK` | 2.1 | 5.6 | -6.3% | 10.1 | 160.7% | 5.8% | -6.1% | **0** | **40** |
+| SOFTBANK GROUP CORP | `SOFTBANK` | 2.1 | 5.6 | -6.3% | 10.2 | 160.7% | 5.8% | -6.0% | **0** | **40** |
 | Coinbase Global, Inc. | `COIN` | 5.2 | 4.9 | 0.1% | 42.0 | 1061.9% | 25.0% | 13.0% | **35** | **25** |
-| SK hynix | `SKHYNIX` | 2.9 | 2.6 | 74.5% | 2.1 | 49.5% | 59.1% | — | **30** | **5** |
+| SK hynix | `SKHYNIX` | 3.1 | 2.6 | 74.5% | 2.2 | 49.5% | 59.1% | — | **30** | **5** |
 | Lumentum Holdings Inc. | `LITE` | 12.5 | 12.3 | 23.4% | 12.9 | 60.4% | 58.5% | 0.3% | **30** | **23** |
-| SK hynix | `SKHY` | 2.9 | 2.6 | 74.5% | 2.1 | 49.5% | 59.1% | — | **30** | **5** |
+| SK hynix | `SKHY` | 3.1 | 2.6 | 74.5% | 2.2 | 49.5% | 59.1% | — | **30** | **5** |
 | Alphabet Inc. | `GOOGL` | 7.2 | 7.0 | 33.3% | 18.0 | -23.8% | 27.4% | -0.0% | **5** | **30** |
 | Amazon.com, Inc. | `AMZN` | 3.4 | 3.7 | 13.1% | 23.3 | -16.6% | 15.8% | -1.3% | **0** | **30** |
 | Intel Corporation | `INTC` | 5.1 | 5.3 | 10.3% | 32.1 | 20.4% | 11.9% | 0.3% | **5** | **28** |
