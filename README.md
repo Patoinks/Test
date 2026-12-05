@@ -2,7 +2,7 @@
 
 Hourly scanner restricted to public companies exposed by the **OKX EEA TradFi / Stock Perpetual API universe**.
 
-**Last scan:** 2026-12-05 12:11 UTC  
+**Last scan:** 2026-12-05 20:39 UTC  
 **Availability scope:** user-confirmed OKX EEA Stock Futures / X-Perp  
 **OKX stock/ETF markets in configured universe:** 72  
 **Public companies analysed:** 55  
@@ -57,7 +57,7 @@ The final ranking adds entry timing without allowing price momentum to create a 
 | 5 | AST SpaceMobile, Inc. | ASTS | -0.0% | 4.1% | 2.0% | 80 | +2 | **82** | **CORE** | yes |
 | 6 | Cerebras Systems Inc. | CBRS | -0.0% | 11.8% | 5.9% | 75 | +5 | **80** | **CORE** | yes |
 | 7 | Okta, Inc. | OKTA | -0.0% | 10.1% | 5.0% | 61 | +4 | **65** | **WATCH** | yes |
-| 8 | IREN LIMITED | IREN | 0.0% | 6.4% | 3.2% | 55 | +3 | **58** | **WATCH** | no |
+| 8 | IREN LIMITED | IREN | 0.0% | 6.4% | 3.2% | 55 | +3 | **58** | **WATCH** | yes |
 
 ## Combined model — LONG
 
@@ -207,12 +207,12 @@ Price/target uses the underlying Yahoo Finance share quote, not the OKX derivati
 | Bloom Energy Corporation | `BE` | 16.6 | 16.7 | 14.3% | 40.3 | 64.8% | 59.8% | -0.0% | **40** | **55** |
 | IREN LIMITED | `IREN` | 8.8 | 18.5 | -72.9% | 53.6 | 116.3% | 207.7% | — | **0** | **55** |
 | Netflix, Inc. | `NFLX` | 4.8 | 5.0 | 31.3% | 15.4 | 5.4% | 10.7% | 10.7% | **35** | **50** |
-| Fluence Energy, Inc. | `FLNC` | 0.4 | 0.4 | -14.8% | -9.8 | 96.4% | 24.6% | -47.4% | **0** | **50** |
+| Fluence Energy, Inc. | `FLNC` | 0.4 | 0.4 | -14.8% | -226.6 | 96.4% | 24.6% | -47.4% | **0** | **50** |
 | Palantir Technologies Inc. | `PLTR` | 58.8 | 57.4 | 45.6% | 69.9 | 50.3% | 54.5% | 0.6% | **45** | **48** |
 | SamsungElec | `SAMSUNG` | 2.1 | 1.8 | 46.1% | 2.5 | 61.4% | 40.6% | 9.6% | **45** | **10** |
 | Super Micro Computer, Inc. | `SMCI` | 0.3 | 0.4 | 8.3% | 3.5 | 6.5% | 11.3% | -50.7% | **35** | **45** |
 | Dell Technologies Inc. | `DELL` | 1.3 | 1.4 | 11.2% | 10.2 | 7.6% | 21.8% | -0.2% | **30** | **45** |
-| Circle Internet Group, Inc. | `CRCL` | 3.8 | 3.2 | 11.3% | 31.6 | 1.2% | 22.6% | 2.3% | **20** | **43** |
+| Circle Internet Group, Inc. | `CRCL` | 3.8 | 3.2 | 11.3% | 32.5 | 1.2% | 22.6% | 2.3% | **20** | **43** |
 | Coinbase Global, Inc. | `COIN` | 4.4 | 4.1 | 0.1% | 36.1 | 1063.3% | 24.7% | 15.2% | **40** | **5** |
 | Nebius Group N.V. | `NBIS` | 13.6 | 17.6 | -18.7% | -33.4 | -3930.8% | 290.1% | -68.5% | **0** | **40** |
 | CoreWeave, Inc. | `CRWV` | 2.7 | 9.0 | -0.5% | -26.6 | 25.0% | 107.6% | -73.7% | **0** | **40** |
