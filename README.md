@@ -2,7 +2,7 @@
 
 Hourly scanner restricted to public companies exposed by the **OKX EEA TradFi / Stock Perpetual API universe**.
 
-**Last scan:** 2026-12-05 20:39 UTC  
+**Last scan:** 2026-12-06 02:25 UTC  
 **Availability scope:** user-confirmed OKX EEA Stock Futures / X-Perp  
 **OKX stock/ETF markets in configured universe:** 72  
 **Public companies analysed:** 55  
@@ -164,7 +164,7 @@ Weighted score: **70% fundamental + 30% P/E trend**.
 | Rank | Company | OKX | Price | Analyst mean target | Gap | Analysts | Currency |
 |---:|---|---|---:|---:|---:|---:|---|
 | 1 | Moderna, Inc. | `MRNA` | 253.34 | 166.37 | **-34.3%** | 19 | USD |
-| 2 | Okta, Inc. | `OKTA` | 228.41 | 224.83 | **-1.6%** | 42 | USD |
+| 2 | Okta, Inc. | `OKTA` | 228.41 | 225.31 | **-1.4%** | 42 | USD |
 
 Price/target uses the underlying Yahoo Finance share quote, not the OKX derivative. Minimum 3 analysts; unreliable price scales and missing coverage excluded. Targets are analyst opinions, not guaranteed forecasts.
 
@@ -223,8 +223,8 @@ Price/target uses the underlying Yahoo Finance share quote, not the OKX derivati
 | Alphabet Inc. | `GOOGL` | 7.4 | 7.2 | 33.3% | 18.7 | -23.8% | 27.4% | -0.0% | **5** | **30** |
 | Amazon.com, Inc. | `AMZN` | 3.5 | 3.7 | 13.1% | 23.3 | -16.6% | 15.8% | -1.3% | **0** | **30** |
 | Intel Corporation | `INTC` | 5.2 | 5.4 | 10.3% | 32.7 | 20.4% | 11.9% | 0.3% | **5** | **28** |
-| BitMine Immersion Technologies, | `BMNR` | 61.6 | 59.4 | -216.3% | 13.1 | 137.9% | 197.6% | -1.3% | **25** | **10** |
 | Strategy Inc | `MSTR` | 55.4 | 83.1 | -1100.1% | 3.7 | 457.6% | 3.1% | -11.8% | **25** | **25** |
+| BitMine Immersion Technologies, | `BMNR` | 61.6 | 59.4 | -216.3% | 13.1 | 137.9% | 197.6% | -1.3% | **25** | **10** |
 | Applied Optoelectronics, Inc. | `AAOI` | 4.8 | 4.4 | -6.8% | 11.7 | 383.4% | 135.1% | -36.7% | **10** | **25** |
 | Hyperliquid Strategies Inc | `PURR` | 94.7 | 82.9 | 6252.0% | 36.2 | -79.8% | 22.8% | — | **0** | **25** |
 
