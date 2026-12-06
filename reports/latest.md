@@ -1,6 +1,6 @@
 # OKX Long / Short Fundamental Scanner
 
-**Updated:** 2026-12-06 02:25 UTC
+**Updated:** 2026-12-06 12:08 UTC
 **OKX stock/RWA perps discovered:** 72
 **Public companies with usable fundamentals:** 55
 
@@ -103,11 +103,11 @@
 | 1 | Credo Technology Group Holding  | `CRDO` | 32.2 | 10.3 | -68.0% | 56.7% | 58.1% | decelerating | **100** | **CORE** |
 | 2 | Marvell Technology, Inc. | `MRVL` | 94.9 | 17.6 | -81.5% | 99.7% | 80.0% | accelerating | **100** | **CORE** |
 | 3 | AXT Inc | `AXT` | 74.9 | 14.4 | -80.8% | 116.3% | 111.5% | decelerating | **100** | **CORE** |
-| 4 | Advanced Micro Devices, Inc. | `AMD` | 96.4 | 25.6 | -73.5% | 117.7% | 83.3% | accelerating | **100** | **CORE** |
+| 4 | Advanced Micro Devices, Inc. | `AMD` | 96.4 | 25.6 | -73.4% | 117.7% | 83.3% | accelerating | **100** | **CORE** |
 | 5 | Broadcom Inc. | `AVGO` | 38.4 | 16.4 | -57.3% | 65.4% | 64.5% | decelerating | **100** | **CORE** |
 | 6 | Coherent Corp. | `COHR` | 50.6 | 15.5 | -69.3% | 51.8% | 38.8% | decelerating | **100** | **CORE** |
 | 7 | Oracle Corporation | `ORCL` | 15.3 | 8.8 | -42.3% | 35.7% | 45.7% | accelerating | **95** | **CORE** |
-| 8 | Arm Holdings plc | `ARM` | 185.5 | 52.1 | -71.9% | 36.5% | 37.3% | accelerating | **95** | **CORE** |
+| 8 | Arm Holdings plc | `ARM` | 185.5 | 52.2 | -71.9% | 36.5% | 37.3% | accelerating | **95** | **CORE** |
 | 9 | Bloom Energy Corporation | `BE` | 130.6 | 40.3 | -69.2% | 64.8% | 59.8% | decelerating | **92** | **CORE** |
 | 10 | NVIDIA Corporation | `NVDA` | 14.9 | 8.4 | -43.9% | 72.0% | 71.6% | decelerating | **90** | **CORE** |
 
@@ -182,7 +182,7 @@ Price/target is from Yahoo Finance, in the underlying share quote currency; not 
 | Apple Inc. | `AAPL` | 10.5 | 10.6 | 33.0% | 32.7 | 12.4% | 8.1% | 2.1% | **5** | **58** |
 | Coca-Cola Company (The) | `KO` | 8.1 | 8.6 | 32.2% | 27.1 | 5.5% | -3.1% | 1.1% | **0** | **58** |
 | Meta Platforms, Inc. | `META` | 6.6 | 6.8 | 37.8% | 17.6 | 16.5% | 21.9% | 1.1% | **57 WATCH** | **38** |
-| Arm Holdings plc | `ARM` | 31.6 | 31.0 | 17.0% | 52.1 | 36.5% | 37.3% | 0.7% | **55 WATCH** | **33** |
+| Arm Holdings plc | `ARM` | 31.6 | 31.0 | 17.0% | 52.2 | 36.5% | 37.3% | 0.7% | **55 WATCH** | **33** |
 | Bloom Energy Corporation | `BE` | 16.6 | 16.7 | 14.3% | 40.3 | 64.8% | 59.8% | -0.0% | **40** | **55** |
 | IREN LIMITED | `IREN` | 8.8 | 18.5 | -72.9% | 53.6 | 116.3% | 207.7% | — | **0** | **55** |
 | Netflix, Inc. | `NFLX` | 4.8 | 5.0 | 31.3% | 15.4 | 5.4% | 10.7% | 10.7% | **35** | **50** |
