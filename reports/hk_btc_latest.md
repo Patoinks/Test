@@ -1,6 +1,6 @@
 # BTC ↔ Hong Kong Correlation Scanner
 
-**Updated:** 2026-12-10 23:00 UTC
+**Updated:** 2026-12-11 12:06 UTC
 
 Purpose: test whether Bitcoin weakness is associated with Hong Kong market weakness,
 without mixing ordinary intraday co-movement with the overnight period when HKEX is closed.
@@ -9,9 +9,9 @@ without mixing ordinary intraday co-movement with the overnight period when HKEX
 
 | Asset | Same 5m corr | Best BTC lead | Best corr | BTC -0.25%/5m events | HK down hit-rate | Avg HK return on BTC drop | Overnight corr | BTC-down -> negative open | Avg opening gap when BTC down |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Hang Seng Index | +0.20 | 0m | +0.20 | 131 | 60% | -0.02% | +0.33 | 62% | -0.36% |
-| Hang Seng TECH | +0.23 | 0m | +0.23 | 131 | 61% | -0.06% | +0.37 | 69% | -0.60% |
-| Xiaomi | +0.11 | 0m | +0.11 | 123 | 55% | -0.04% | +0.24 | 48% | -0.13% |
+| Hang Seng Index | +0.21 | 0m | +0.21 | 139 | 60% | -0.02% | +0.33 | 62% | -0.41% |
+| Hang Seng TECH | +0.24 | 0m | +0.24 | 139 | 60% | -0.06% | +0.37 | 69% | -0.65% |
+| Xiaomi | +0.12 | 0m | +0.12 | 131 | 56% | -0.04% | +0.25 | 52% | -0.22% |
 
 ## BTC lead / lag detail
 
@@ -19,17 +19,17 @@ without mixing ordinary intraday co-movement with the overnight period when HKEX
 
 | Asset | BTC lead | Correlation | Samples |
 |---|---:|---:|---:|
-| Hang Seng Index | 0m | +0.20 | 2924 |
+| Hang Seng Index | 0m | +0.21 | 2924 |
 | Hang Seng Index | 5m | +0.01 | 2924 |
 | Hang Seng Index | 15m | -0.01 | 2924 |
-| Hang Seng Index | 30m | +0.03 | 2924 |
+| Hang Seng Index | 30m | +0.02 | 2924 |
 | Hang Seng Index | 60m | -0.04 | 2924 |
-| Hang Seng TECH | 0m | +0.23 | 2924 |
+| Hang Seng TECH | 0m | +0.24 | 2924 |
 | Hang Seng TECH | 5m | +0.01 | 2924 |
-| Hang Seng TECH | 15m | -0.01 | 2924 |
+| Hang Seng TECH | 15m | -0.02 | 2924 |
 | Hang Seng TECH | 30m | +0.03 | 2924 |
-| Hang Seng TECH | 60m | -0.04 | 2924 |
-| Xiaomi | 0m | +0.11 | 2749 |
+| Hang Seng TECH | 60m | -0.03 | 2924 |
+| Xiaomi | 0m | +0.12 | 2749 |
 | Xiaomi | 5m | -0.00 | 2749 |
 | Xiaomi | 15m | +0.01 | 2749 |
 | Xiaomi | 30m | +0.02 | 2749 |
