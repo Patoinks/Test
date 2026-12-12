@@ -1,6 +1,6 @@
 # BTC ↔ Hong Kong Correlation Scanner
 
-**Updated:** 2026-12-12 05:57 UTC
+**Updated:** 2026-12-12 22:25 UTC
 
 Purpose: test whether Bitcoin weakness is associated with Hong Kong market weakness,
 without mixing ordinary intraday co-movement with the overnight period when HKEX is closed.
@@ -9,9 +9,9 @@ without mixing ordinary intraday co-movement with the overnight period when HKEX
 
 | Asset | Same 5m corr | Best BTC lead | Best corr | BTC -0.25%/5m events | HK down hit-rate | Avg HK return on BTC drop | Overnight corr | BTC-down -> negative open | Avg opening gap when BTC down |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Hang Seng Index | +0.21 | 0m | +0.21 | 137 | 60% | -0.02% | +0.33 | 61% | -0.41% |
-| Hang Seng TECH | +0.24 | 0m | +0.24 | 137 | 60% | -0.06% | +0.37 | 68% | -0.67% |
-| Xiaomi | +0.12 | 0m | +0.12 | 128 | 57% | -0.03% | +0.26 | 50% | -0.22% |
+| Hang Seng Index | +0.21 | 0m | +0.21 | 139 | 60% | -0.02% | +0.33 | 61% | -0.41% |
+| Hang Seng TECH | +0.24 | 0m | +0.24 | 139 | 60% | -0.06% | +0.37 | 68% | -0.67% |
+| Xiaomi | +0.12 | 0m | +0.12 | 131 | 56% | -0.04% | +0.25 | 50% | -0.21% |
 
 ## BTC lead / lag detail
 
