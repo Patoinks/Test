@@ -1,6 +1,6 @@
 # OKX Long / Short Fundamental Scanner
 
-**Updated:** 2026-12-20 06:32 UTC
+**Updated:** 2026-12-20 13:29 UTC
 **OKX stock/RWA perps discovered:** 72
 **Public companies with usable fundamentals:** 55
 
@@ -178,7 +178,7 @@ Price/target is from Yahoo Finance, in the underlying share quote currency; not 
 | XIAOMI-W | `XIAOMI` | 1.4 | 1.3 | 3.3% | 17.0 | 38.7% | 15.7% | -5.8% | **70 WATCH** | **10** |
 | Oracle Corporation | `ORCL` | 4.9 | 6.9 | 35.3% | 11.1 | 32.3% | 44.8% | -14.2% | **70 WATCH** | **10** |
 | Applovin Corporation | `APP` | 21.4 | 21.5 | 77.8% | 23.4 | 27.8% | 26.2% | 2.3% | **67 WATCH** | **18** |
-| Micron Technology, Inc. | `MU` | 5.0 | 4.6 | 79.7% | 3.9 | 14.2% | 13.0% | 4.8% | **65 WATCH** | **30** |
+| Micron Technology, Inc. | `MU` | 5.0 | 4.6 | 79.7% | 3.9 | 14.2% | 13.0% | 5.2% | **65 WATCH** | **30** |
 | Tesla, Inc. | `TSLA` | 15.0 | 14.7 | 3.4% | 182.6 | 24.8% | 14.3% | 0.3% | **22** | **63 WATCH** |
 | Coherent Corp. | `COHR` | 7.3 | 7.7 | 14.1% | 18.6 | 52.4% | 39.5% | -2.9% | **60 WATCH** | **35** |
 | Apple Inc. | `AAPL` | 10.3 | 10.3 | 33.0% | 31.9 | 12.4% | 8.1% | 2.2% | **5** | **58** |
@@ -204,8 +204,8 @@ Price/target is from Yahoo Finance, in the underlying share quote currency; not 
 | Alphabet Inc. | `GOOGL` | 7.4 | 7.2 | 33.3% | 18.3 | -23.8% | 27.7% | -0.0% | **5** | **30** |
 | Amazon.com, Inc. | `AMZN` | 3.6 | 3.8 | 13.1% | 24.2 | -16.4% | 15.9% | -1.2% | **0** | **30** |
 | Intel Corporation | `INTC` | 5.2 | 5.4 | 10.3% | 32.8 | 20.8% | 12.0% | 0.3% | **5** | **28** |
-| Strategy Inc | `MSTR` | 52.0 | 78.6 | -1100.1% | 3.4 | 209.9% | 3.1% | -12.6% | **25** | **25** |
 | BitMine Immersion Technologies, | `BMNR` | 63.6 | 61.4 | -216.3% | 13.5 | 137.9% | 197.6% | -1.3% | **25** | **10** |
+| Strategy Inc | `MSTR` | 52.0 | 78.6 | -1100.1% | 3.4 | 209.9% | 3.1% | -12.6% | **25** | **25** |
 | Applied Optoelectronics, Inc. | `AAOI` | 4.3 | 4.0 | -6.8% | 10.1 | 398.5% | 137.8% | -40.7% | **10** | **25** |
 | Hyperliquid Strategies Inc | `PURR` | 104.1 | 92.4 | 6252.0% | 39.8 | -79.8% | 22.8% | — | **0** | **25** |
 | Circle Internet Group, Inc. | `CRCL` | 3.9 | 3.3 | 11.3% | 37.0 | -1.6% | 21.8% | 2.2% | **5** | **23** |
