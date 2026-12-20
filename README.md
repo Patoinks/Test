@@ -2,7 +2,7 @@
 
 Hourly scanner restricted to public companies exposed by the **OKX EEA TradFi / Stock Perpetual API universe**.
 
-**Last scan:** 2026-12-20 13:29 UTC  
+**Last scan:** 2026-12-20 18:34 UTC  
 **Availability scope:** user-confirmed OKX EEA Stock Futures / X-Perp  
 **OKX stock/ETF markets in configured universe:** 72  
 **Public companies analysed:** 55  
@@ -102,7 +102,7 @@ Weighted score: **70% fundamental + 30% P/E trend**.
 | 6 | Coherent Corp. | `COHR` | 59.5 | 18.6 | -68.8% | 52.4% | 39.5% | decelerating | **100** | **CORE** |
 | 7 | Oracle Corporation | `ORCL` | 20.5 | 11.1 | -45.8% | 32.3% | 44.8% | accelerating | **95** | **CORE** |
 | 8 | Arm Holdings plc | `ARM` | 224.4 | 63.1 | -71.9% | 36.7% | 37.3% | accelerating | **95** | **CORE** |
-| 9 | Bloom Energy Corporation | `BE` | 129.0 | 39.8 | -69.2% | 64.8% | 59.8% | decelerating | **92** | **CORE** |
+| 9 | Bloom Energy Corporation | `BE` | 128.2 | 39.5 | -69.2% | 64.8% | 59.8% | decelerating | **92** | **CORE** |
 | 10 | NVIDIA Corporation | `NVDA` | 14.8 | 8.5 | -42.6% | 72.3% | 71.5% | decelerating | **90** | **CORE** |
 
 ## P/E Expansion + Weakening — SHORT
@@ -210,7 +210,7 @@ Price/target uses the underlying Yahoo Finance share quote, not the OKX derivati
 | Meta Platforms, Inc. | `META` | 7.5 | 7.7 | 37.8% | 20.0 | 16.3% | 22.0% | 0.9% | **49** | **38** |
 | Palantir Technologies Inc. | `PLTR` | 67.5 | 66.1 | 45.6% | 80.3 | 50.3% | 55.0% | 0.5% | **33** | **48** |
 | Dell Technologies Inc. | `DELL` | 1.2 | 1.4 | 11.3% | 10.1 | 8.0% | 21.8% | 2.3% | **45** | **38** |
-| Bloom Energy Corporation | `BE` | 16.4 | 16.5 | 14.3% | 39.8 | 64.8% | 59.8% | -0.0% | **45** | **35** |
+| Bloom Energy Corporation | `BE` | 16.4 | 16.5 | 14.3% | 39.5 | 64.8% | 59.8% | -0.0% | **45** | **35** |
 | Adobe Inc. | `ADBE` | 3.0 | 3.0 | 35.4% | 6.7 | 9.9% | 5.0% | — | **45** | **30** |
 | SamsungElec | `SAMSUNG` | 2.0 | 1.6 | 46.1% | 2.4 | 58.8% | 38.4% | 10.2% | **45** | **10** |
 | Super Micro Computer, Inc. | `SMCI` | 0.3 | 0.4 | 8.3% | 3.8 | 6.5% | 11.3% | -47.7% | **35** | **45** |
@@ -225,8 +225,8 @@ Price/target uses the underlying Yahoo Finance share quote, not the OKX derivati
 | Alphabet Inc. | `GOOGL` | 7.4 | 7.2 | 33.3% | 18.3 | -23.8% | 27.7% | -0.0% | **5** | **30** |
 | Amazon.com, Inc. | `AMZN` | 3.6 | 3.8 | 13.1% | 24.2 | -16.4% | 15.9% | -1.2% | **0** | **30** |
 | Intel Corporation | `INTC` | 5.2 | 5.4 | 10.3% | 32.8 | 20.8% | 12.0% | 0.3% | **5** | **28** |
-| BitMine Immersion Technologies, | `BMNR` | 63.6 | 61.4 | -216.3% | 13.5 | 137.9% | 197.6% | -1.3% | **25** | **10** |
 | Strategy Inc | `MSTR` | 52.0 | 78.6 | -1100.1% | 3.4 | 209.9% | 3.1% | -12.6% | **25** | **25** |
+| BitMine Immersion Technologies, | `BMNR` | 63.6 | 61.4 | -216.3% | 13.5 | 137.9% | 197.6% | -1.3% | **25** | **10** |
 | Applied Optoelectronics, Inc. | `AAOI` | 4.3 | 4.0 | -6.8% | 10.1 | 398.5% | 137.8% | -40.7% | **10** | **25** |
 | Hyperliquid Strategies Inc | `PURR` | 104.1 | 92.4 | 6252.0% | 39.8 | -79.8% | 22.8% | — | **0** | **25** |
 | Circle Internet Group, Inc. | `CRCL` | 3.9 | 3.3 | 11.3% | 37.0 | -1.6% | 21.8% | 2.2% | **5** | **23** |
