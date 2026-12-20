@@ -1,6 +1,6 @@
 # OKX Long / Short Fundamental Scanner
 
-**Updated:** 2026-12-20 01:09 UTC
+**Updated:** 2026-12-20 06:32 UTC
 **OKX stock/RWA perps discovered:** 72
 **Public companies with usable fundamentals:** 55
 
@@ -116,7 +116,7 @@
 
 | Rank | Company | OKX | Trail P/E | Fwd P/E | P/E change | EPS +1y | Rev +1y | Rev trend | SHORT score | Signal |
 |---:|---|---|---:|---:|---:|---:|---:|---|---:|---|
-| 1 | Hyperliquid Strategies Inc | `PURR` | 3.5 | 39.8 | 1051.2% | -79.8% | 22.8% | decelerating | **80** | **CORE** |
+| 1 | Hyperliquid Strategies Inc | `PURR` | 3.4 | 39.8 | 1070.7% | -79.8% | 22.8% | decelerating | **80** | **CORE** |
 | 2 | Circle Internet Group, Inc. | `CRCL` | 27.5 | 37.0 | 34.6% | -1.6% | 21.8% | accelerating | **60** | **WATCH** |
 | 3 | Alphabet Inc. | `GOOGL` | 14.8 | 18.3 | 24.3% | -23.8% | 27.7% | accelerating | **50** | **WATCH** |
 
@@ -188,7 +188,7 @@ Price/target is from Yahoo Finance, in the underlying share quote currency; not 
 | Fluence Energy, Inc. | `FLNC` | 0.5 | 0.5 | -14.8% | -286.2 | 96.4% | 23.2% | -37.5% | **0** | **50** |
 | Meta Platforms, Inc. | `META` | 7.5 | 7.7 | 37.8% | 20.0 | 16.3% | 22.0% | 0.9% | **49** | **38** |
 | Palantir Technologies Inc. | `PLTR` | 67.5 | 66.1 | 45.6% | 80.3 | 50.3% | 55.0% | 0.5% | **33** | **48** |
-| Dell Technologies Inc. | `DELL` | 1.2 | 1.4 | 11.3% | 10.2 | 8.0% | 21.8% | 2.3% | **45** | **38** |
+| Dell Technologies Inc. | `DELL` | 1.2 | 1.4 | 11.3% | 10.1 | 8.0% | 21.8% | 2.3% | **45** | **38** |
 | Bloom Energy Corporation | `BE` | 16.4 | 16.5 | 14.3% | 39.8 | 64.8% | 59.8% | -0.0% | **45** | **35** |
 | Adobe Inc. | `ADBE` | 3.0 | 3.0 | 35.4% | 6.7 | 9.9% | 5.0% | — | **45** | **30** |
 | SamsungElec | `SAMSUNG` | 2.0 | 1.6 | 46.1% | 2.4 | 58.8% | 38.4% | 10.2% | **45** | **10** |
