@@ -1,6 +1,6 @@
 # BTC ↔ Hong Kong Correlation Scanner
 
-**Updated:** 2026-12-21 02:17 UTC
+**Updated:** 2026-12-21 10:48 UTC
 
 Purpose: test whether Bitcoin weakness is associated with Hong Kong market weakness,
 without mixing ordinary intraday co-movement with the overnight period when HKEX is closed.
@@ -19,21 +19,21 @@ without mixing ordinary intraday co-movement with the overnight period when HKEX
 
 | Asset | BTC lead | Correlation | Samples |
 |---|---:|---:|---:|
-| Hang Seng Index | 0m | +0.20 | 2794 |
-| Hang Seng Index | 5m | +0.01 | 2794 |
-| Hang Seng Index | 15m | -0.02 | 2794 |
-| Hang Seng Index | 30m | +0.01 | 2794 |
-| Hang Seng Index | 60m | -0.03 | 2794 |
-| Hang Seng TECH | 0m | +0.24 | 2794 |
-| Hang Seng TECH | 5m | +0.00 | 2794 |
-| Hang Seng TECH | 15m | -0.02 | 2794 |
-| Hang Seng TECH | 30m | +0.02 | 2794 |
-| Hang Seng TECH | 60m | -0.03 | 2794 |
-| Xiaomi | 0m | +0.12 | 2630 |
-| Xiaomi | 5m | +0.00 | 2630 |
-| Xiaomi | 15m | +0.02 | 2630 |
-| Xiaomi | 30m | +0.00 | 2630 |
-| Xiaomi | 60m | -0.02 | 2630 |
+| Hang Seng Index | 0m | +0.20 | 2856 |
+| Hang Seng Index | 5m | +0.00 | 2856 |
+| Hang Seng Index | 15m | -0.02 | 2856 |
+| Hang Seng Index | 30m | +0.00 | 2856 |
+| Hang Seng Index | 60m | -0.03 | 2856 |
+| Hang Seng TECH | 0m | +0.24 | 2856 |
+| Hang Seng TECH | 5m | -0.00 | 2856 |
+| Hang Seng TECH | 15m | -0.02 | 2856 |
+| Hang Seng TECH | 30m | +0.02 | 2856 |
+| Hang Seng TECH | 60m | -0.02 | 2856 |
+| Xiaomi | 0m | +0.12 | 2688 |
+| Xiaomi | 5m | +0.00 | 2688 |
+| Xiaomi | 15m | +0.02 | 2688 |
+| Xiaomi | 30m | +0.00 | 2688 |
+| Xiaomi | 60m | -0.01 | 2688 |
 
 ## Method
 

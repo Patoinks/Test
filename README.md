@@ -2,7 +2,7 @@
 
 Hourly scanner restricted to public companies exposed by the **OKX EEA TradFi / Stock Perpetual API universe**.
 
-**Last scan:** 2026-12-21 02:17 UTC  
+**Last scan:** 2026-12-21 10:48 UTC  
 **Availability scope:** user-confirmed OKX EEA Stock Futures / X-Perp  
 **OKX stock/ETF markets in configured universe:** 72  
 **Public companies analysed:** 55  
@@ -35,28 +35,28 @@ The final ranking adds entry timing without allowing price momentum to create a 
 
 | Rank | Company | OKX | 24h | 7d | 50/50 move | Base LONG | Timing adj. | Final | Signal | Prev. LONG? |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---|---|
-| 1 | Taiwan Semiconductor Manufactur | TSM | 0.0% | 7.3% | 3.6% | 88 | -3 | **85** | **CORE** | yes |
-| 2 | QUALCOMM Incorporated | QCOM | -0.0% | 8.5% | 4.2% | 85 | -3 | **82** | **CORE** | yes |
-| 3 | Sandisk Corporation | SNDK | 0.0% | 7.9% | 3.9% | 82 | -3 | **79** | **CORE** | yes |
-| 4 | Marvell Technology, Inc. | MRVL | 0.0% | 17.7% | 8.8% | 84 | -7 | **77** | **CORE** | yes |
-| 5 | Broadcom Inc. | AVGO | 0.0% | 11.5% | 5.7% | 82 | -5 | **77** | **CORE** | yes |
-| 6 | Credo Technology Group Holding  | CRDO | -0.0% | 15.9% | 7.9% | 82 | -6 | **76** | **CORE** | yes |
-| 7 | NVIDIA Corporation | NVDA | -0.0% | 10.7% | 5.4% | 80 | -4 | **76** | **CORE** | yes |
-| 8 | Corning Incorporated | GLW | -0.0% | 9.6% | 4.8% | 80 | -4 | **76** | **CORE** | yes |
-| 9 | Robinhood Markets, Inc. | HOOD | 0.0% | 9.0% | 4.5% | 80 | -4 | **76** | **CORE** | yes |
-| 10 | Advanced Micro Devices, Inc. | AMD | -0.0% | 22.0% | 11.0% | 84 | -9 | **75** | **CORE** | yes |
+| 1 | Taiwan Semiconductor Manufactur | TSM | 0.0% | 9.9% | 4.9% | 88 | -4 | **84** | **CORE** | yes |
+| 2 | QUALCOMM Incorporated | QCOM | -0.0% | 13.8% | 6.9% | 85 | -6 | **79** | **CORE** | yes |
+| 3 | Sandisk Corporation | SNDK | 0.0% | 7.1% | 3.5% | 82 | -3 | **79** | **CORE** | yes |
+| 4 | Broadcom Inc. | AVGO | 0.0% | 12.3% | 6.2% | 82 | -5 | **77** | **CORE** | yes |
+| 5 | Marvell Technology, Inc. | MRVL | 0.0% | 18.8% | 9.4% | 84 | -8 | **76** | **CORE** | yes |
+| 6 | Robinhood Markets, Inc. | HOOD | 0.0% | 9.2% | 4.6% | 80 | -4 | **76** | **CORE** | yes |
+| 7 | Corning Incorporated | GLW | -0.0% | 11.3% | 5.7% | 80 | -5 | **75** | **CORE** | yes |
+| 8 | Advanced Micro Devices, Inc. | AMD | -0.0% | 25.5% | 12.8% | 84 | -10 | **74** | **WATCH** | yes |
+| 9 | Western Digital Corporation | WDC | -0.0% | 15.8% | 7.9% | 80 | -6 | **74** | **WATCH** | yes |
+| 10 | NVIDIA Corporation | NVDA | -0.0% | 14.2% | 7.1% | 80 | -6 | **74** | **WATCH** | yes |
 
 ## Final model + Price Timing — SHORT
 
 | Rank | Company | OKX | 24h | 7d | 50/50 move | Base SHORT | Timing adj. | Final | Signal | Prev. SHORT? |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---|---|
-| 1 | Rocket Lab Corporation | RKLB | -0.0% | 7.3% | 3.7% | 100 | +3 | **100** | **CORE** | yes |
-| 2 | Cerebras Systems Inc. | CBRS | -0.0% | 35.3% | 17.7% | 82 | +14 | **96** | **CORE** | yes |
-| 3 | Moderna, Inc. | MRNA | 0.0% | 2.4% | 1.2% | 94 | +1 | **95** | **CORE** | yes |
-| 4 | IonQ, Inc. | IONQ | -0.0% | 26.6% | 13.3% | 82 | +11 | **93** | **CORE** | yes |
-| 5 | AST SpaceMobile, Inc. | ASTS | -0.0% | 17.6% | 8.8% | 80 | +7 | **87** | **CORE** | yes |
-| 6 | USA Rare Earth, Inc. | USAR | -0.0% | -20.2% | -10.1% | 86 | -8 | **78** | **CORE** | yes |
-| 7 | Okta, Inc. | OKTA | -0.0% | 14.5% | 7.3% | 61 | +6 | **67** | **WATCH** | yes |
+| 1 | Rocket Lab Corporation | RKLB | -0.0% | 5.3% | 2.6% | 100 | +2 | **100** | **CORE** | yes |
+| 2 | Cerebras Systems Inc. | CBRS | -0.0% | 39.7% | 19.8% | 82 | +16 | **98** | **CORE** | yes |
+| 3 | Moderna, Inc. | MRNA | 0.0% | 6.0% | 3.0% | 94 | +2 | **96** | **CORE** | yes |
+| 4 | IonQ, Inc. | IONQ | -0.0% | 29.3% | 14.6% | 82 | +12 | **94** | **CORE** | yes |
+| 5 | AST SpaceMobile, Inc. | ASTS | -0.0% | 20.0% | 10.0% | 80 | +8 | **88** | **CORE** | yes |
+| 6 | USA Rare Earth, Inc. | USAR | -0.0% | -5.9% | -3.0% | 86 | -2 | **84** | **CORE** | yes |
+| 7 | Okta, Inc. | OKTA | -0.0% | 14.0% | 7.0% | 61 | +6 | **67** | **WATCH** | yes |
 
 ## Combined model — LONG
 
@@ -95,8 +95,8 @@ Weighted score: **70% fundamental + 30% P/E trend**.
 |---:|---|---|---:|---:|---:|---:|---:|---|---:|---|
 | 1 | Broadcom Inc. | `AVGO` | 41.8 | 12.7 | -69.5% | 55.4% | 56.5% | decelerating | **100** | **CORE** |
 | 2 | Marvell Technology, Inc. | `MRVL` | 109.5 | 20.2 | -81.5% | 99.5% | 80.1% | accelerating | **100** | **CORE** |
-| 3 | Credo Technology Group Holding  | `CRDO` | 33.7 | 10.4 | -69.2% | 56.5% | 57.8% | decelerating | **100** | **CORE** |
-| 4 | Advanced Micro Devices, Inc. | `AMD` | 109.6 | 29.1 | -73.4% | 118.2% | 83.6% | accelerating | **100** | **CORE** |
+| 3 | Advanced Micro Devices, Inc. | `AMD` | 109.6 | 29.1 | -73.4% | 118.2% | 83.6% | accelerating | **100** | **CORE** |
+| 4 | Credo Technology Group Holding  | `CRDO` | 33.7 | 10.4 | -69.2% | 56.5% | 57.8% | decelerating | **100** | **CORE** |
 | 5 | AXT Inc | `AXT` | 79.3 | 16.2 | -79.6% | 116.3% | 111.5% | decelerating | **100** | **CORE** |
 | 6 | Coherent Corp. | `COHR` | 59.5 | 18.6 | -68.8% | 52.4% | 39.5% | decelerating | **100** | **CORE** |
 | 7 | Oracle Corporation | `ORCL` | 20.5 | 11.1 | -45.8% | 32.3% | 44.8% | accelerating | **95** | **CORE** |
@@ -134,7 +134,7 @@ Weighted score: **70% fundamental + 30% P/E trend**.
 | 3 | Sandisk Corporation | `SNDK-USDT-SWAP` | **82** | **CORE** | 3.6 | 3.5 | 72.7% | 2.6 | 22.6% | 10.7% |
 | 4 | Microsoft Corporation | `MSFT-USDT-SWAP` | **77** | **WATCH** | 9.7 | 9.9 | 47.1% | 18.7 | 20.8% | 0.1% |
 | 5 | Corning Incorporated | `GLW-USDT-SWAP` | **77** | **WATCH** | 5.4 | 5.8 | 16.8% | 24.5 | 21.2% | 0.9% |
-| 6 | Robinhood Markets, Inc. | `HOOD-USDT-SWAP` | **77** | **WATCH** | 13.0 | 12.5 | 45.7% | 22.6 | 28.5% | — |
+| 6 | Robinhood Markets, Inc. | `HOOD-USDT-SWAP` | **77** | **WATCH** | 13.0 | 12.5 | 45.7% | 22.6 | 28.6% | — |
 | 7 | Advanced Micro Devices, Inc. | `AMD-USDT-SWAP` | **77** | **WATCH** | 18.7 | 18.4 | 17.8% | 29.1 | 83.6% | 0.9% |
 | 8 | Marvell Technology, Inc. | `MRVL-USDT-SWAP` | **77** | **WATCH** | 15.0 | 14.7 | 18.0% | 20.2 | 80.1% | 1.0% |
 | 9 | Applied Materials, Inc. | `AMAT-USDT-SWAP` | **75** | **WATCH** | 7.5 | 7.4 | 32.9% | 13.2 | 20.7% | 0.9% |
@@ -147,8 +147,8 @@ Weighted score: **70% fundamental + 30% P/E trend**.
 | 1 | Hyperliquid Strategies Inc | `PURR` | 8.16 | 22.50 | **175.7%** | 4 | USD |
 | 2 | Applied Optoelectronics, Inc. | `AAOI` | 35.40 | 97.00 | **174.0%** | 6 | USD |
 | 3 | Sandisk Corporation | `SNDK` | 92.32 | 220.45 | **138.8%** | 24 | USD |
-| 4 | SamsungElec | `SAMSUNG` | 178800.00 | 422388.88 | **136.2%** | 36 | KRW |
-| 5 | SK hynix | `SKHYNIX` | 1218000.00 | 2719844.80 | **123.3%** | 39 | KRW |
+| 4 | SamsungElec | `SAMSUNG` | 185600.00 | 422388.88 | **127.6%** | 36 | KRW |
+| 5 | SK hynix | `SKHYNIX` | 1247000.00 | 2719844.80 | **118.1%** | 39 | KRW |
 | 6 | Nebius Group N.V. | `NBIS` | 106.17 | 220.86 | **108.0%** | 22 | USD |
 | 7 | AXT Inc | `AXT` | 41.22 | 82.77 | **100.8%** | 7 | USD |
 | 8 | Circle Internet Group, Inc. | `CRCL` | 45.58 | 88.34 | **93.8%** | 26 | USD |
@@ -166,7 +166,7 @@ Weighted score: **70% fundamental + 30% P/E trend**.
 |---:|---|---|---:|---:|---:|---:|---|
 | 1 | Moderna, Inc. | `MRNA` | 240.76 | 168.84 | **-29.9%** | 19 | USD |
 | 2 | Fluence Energy, Inc. | `FLNC` | 6.55 | 6.46 | **-1.4%** | 20 | USD |
-| 3 | Applovin Corporation | `APP` | 491.71 | 488.92 | **-0.6%** | 34 | USD |
+| 3 | Applovin Corporation | `APP` | 491.71 | 490.69 | **-0.2%** | 34 | USD |
 
 Price/target uses the underlying Yahoo Finance share quote, not the OKX derivative. Minimum 3 analysts; unreliable price scales and missing coverage excluded. Targets are analyst opinions, not guaranteed forecasts.
 
@@ -184,19 +184,19 @@ Price/target uses the underlying Yahoo Finance share quote, not the OKX derivati
 | IonQ, Inc. | `IONQ` | 44.7 | 39.4 | -306.3% | -25.5 | -40.1% | 71.5% | -0.7% | **0** | **82 WATCH** |
 | Okta, Inc. | `OKTA` | 12.4 | 11.7 | 10.0% | 50.3 | 11.8% | 11.1% | 2.6% | **8** | **80 CORE** |
 | AST SpaceMobile, Inc. | `ASTS` | 78.9 | 71.5 | -393.3% | -18.5 | 21.6% | 242.1% | -16.8% | **0** | **80 WATCH** |
+| Robinhood Markets, Inc. | `HOOD` | 13.0 | 12.5 | 45.7% | 22.6 | 39.7% | 28.6% | — | **77 WATCH** | **0** |
 | Marvell Technology, Inc. | `MRVL` | 15.0 | 14.7 | 18.0% | 20.2 | 99.5% | 80.1% | 1.0% | **77 WATCH** | **13** |
-| Robinhood Markets, Inc. | `HOOD` | 13.0 | 12.5 | 45.7% | 22.6 | 39.5% | 28.5% | — | **77 WATCH** | **0** |
 | Corning Incorporated | `GLW` | 5.4 | 5.8 | 16.8% | 24.5 | 34.7% | 21.2% | 0.9% | **77 WATCH** | **13** |
 | Advanced Micro Devices, Inc. | `AMD` | 18.7 | 18.4 | 17.8% | 29.1 | 118.2% | 83.6% | 0.9% | **77 WATCH** | **13** |
 | Microsoft Corporation | `MSFT` | 9.7 | 9.9 | 47.1% | 18.7 | 20.9% | 20.8% | 0.1% | **77 WATCH** | **3** |
 | Broadcom Inc. | `AVGO` | 17.6 | 17.8 | 51.7% | 12.7 | 55.4% | 56.5% | 1.8% | **75 WATCH** | **28** |
 | NVIDIA Corporation | `NVDA` | 9.4 | 9.3 | 66.1% | 8.5 | 72.3% | 71.5% | 2.3% | **75 WATCH** | **18** |
+| Western Digital Corporation | `WDC` | 9.4 | 9.4 | 40.9% | 9.2 | 60.8% | 39.0% | 2.0% | **75 WATCH** | **18** |
 | Credo Technology Group Holding  | `CRDO` | 10.4 | 9.9 | 30.6% | 10.4 | 56.5% | 57.8% | 1.8% | **75 WATCH** | **18** |
 | Applied Materials, Inc. | `AMAT` | 7.5 | 7.4 | 32.9% | 13.2 | 27.9% | 20.7% | 0.9% | **75 WATCH** | **18** |
 | AXT Inc | `AXT` | 15.8 | 13.5 | 19.6% | 16.2 | 116.3% | 111.5% | 0.7% | **75 WATCH** | **28** |
-| Western Digital Corporation | `WDC` | 9.4 | 9.4 | 40.9% | 9.2 | 60.8% | 39.0% | 2.0% | **75 WATCH** | **18** |
-| XIAOMI-W | `XIAOMI` | 1.5 | 1.3 | 3.3% | 17.2 | 38.7% | 15.7% | -5.7% | **70 WATCH** | **10** |
 | Oracle Corporation | `ORCL` | 4.9 | 6.9 | 35.3% | 11.1 | 32.3% | 44.8% | -14.2% | **70 WATCH** | **10** |
+| XIAOMI-W | `XIAOMI` | 1.5 | 1.3 | 3.3% | 17.3 | 38.7% | 15.7% | -5.7% | **70 WATCH** | **10** |
 | Applovin Corporation | `APP` | 21.4 | 21.5 | 77.8% | 23.4 | 27.8% | 26.2% | 2.3% | **67 WATCH** | **18** |
 | Micron Technology, Inc. | `MU` | 5.0 | 4.6 | 79.7% | 3.9 | 14.2% | 13.0% | 5.2% | **65 WATCH** | **30** |
 | Tesla, Inc. | `TSLA` | 15.0 | 14.7 | 3.4% | 182.6 | 24.8% | 14.3% | 0.3% | **22** | **63 WATCH** |
@@ -210,22 +210,22 @@ Price/target uses the underlying Yahoo Finance share quote, not the OKX derivati
 | Dell Technologies Inc. | `DELL` | 1.2 | 1.4 | 11.3% | 10.1 | 8.0% | 21.8% | 2.3% | **45** | **38** |
 | Bloom Energy Corporation | `BE` | 16.4 | 16.5 | 14.3% | 39.5 | 64.8% | 59.8% | -0.0% | **45** | **35** |
 | Adobe Inc. | `ADBE` | 3.0 | 3.0 | 35.4% | 6.7 | 9.9% | 5.0% | — | **45** | **30** |
-| SamsungElec | `SAMSUNG` | 2.0 | 1.6 | 46.1% | 2.4 | 58.8% | 38.4% | 10.2% | **45** | **10** |
+| SamsungElec | `SAMSUNG` | 2.0 | 1.6 | 46.1% | 2.5 | 58.8% | 38.4% | 9.8% | **45** | **10** |
 | Super Micro Computer, Inc. | `SMCI` | 0.3 | 0.4 | 8.3% | 3.8 | 6.5% | 11.3% | -47.7% | **35** | **45** |
 | Arm Holdings plc | `ARM` | 38.2 | 37.7 | 17.0% | 63.1 | 36.7% | 37.3% | 0.5% | **43** | **33** |
 | Lumentum Holdings Inc. | `LITE` | 16.7 | 16.6 | 23.4% | 17.2 | 60.2% | 58.6% | 0.2% | **10** | **43** |
 | Coinbase Global, Inc. | `COIN` | 4.6 | 4.2 | 0.1% | 37.6 | 938.3% | 23.5% | 14.8% | **40** | **5** |
 | Nebius Group N.V. | `NBIS` | 14.2 | 18.2 | -18.7% | -36.5 | -3930.8% | 286.2% | -65.6% | **0** | **40** |
-| CoreWeave, Inc. | `CRWV` | 3.2 | 9.4 | -0.5% | -34.6 | 30.1% | 107.7% | -62.9% | **0** | **40** |
-| SOFTBANK GROUP CORP | `SOFTBANK` | 3.1 | 6.4 | -6.3% | 15.4 | 174.5% | 5.9% | -4.0% | **0** | **40** |
+| CoreWeave, Inc. | `CRWV` | 3.2 | 9.4 | -0.5% | -34.2 | 30.1% | 107.7% | -62.9% | **0** | **40** |
+| SOFTBANK GROUP CORP | `SOFTBANK` | 3.1 | 6.4 | -6.3% | 15.3 | 174.5% | 5.9% | -4.0% | **0** | **40** |
 | IREN LIMITED | `IREN` | 8.7 | 18.3 | -72.9% | 31.5 | 113.0% | 211.3% | — | **0** | **35** |
-| SK hynix | `SKHYNIX` | 3.2 | 2.9 | 74.5% | 2.3 | 47.7% | 57.8% | — | **30** | **5** |
-| SK hynix | `SKHY` | 3.2 | 2.9 | 74.5% | 2.3 | 47.7% | 57.8% | — | **30** | **5** |
+| SK hynix | `SKHYNIX` | 3.3 | 2.9 | 74.5% | 2.3 | 47.7% | 57.8% | — | **30** | **5** |
+| SK hynix | `SKHY` | 3.3 | 2.9 | 74.5% | 2.3 | 47.7% | 57.8% | — | **30** | **5** |
 | Alphabet Inc. | `GOOGL` | 7.4 | 7.2 | 33.3% | 18.3 | -23.8% | 27.7% | -0.0% | **5** | **30** |
 | Amazon.com, Inc. | `AMZN` | 3.6 | 3.8 | 13.1% | 24.2 | -16.4% | 15.9% | -1.2% | **0** | **30** |
 | Intel Corporation | `INTC` | 5.2 | 5.4 | 10.3% | 32.8 | 20.8% | 12.0% | 0.3% | **5** | **28** |
-| Strategy Inc | `MSTR` | 52.0 | 78.6 | -1100.1% | 3.4 | 209.9% | 3.1% | -12.6% | **25** | **25** |
 | BitMine Immersion Technologies, | `BMNR` | 63.6 | 61.4 | -216.3% | 13.5 | 137.9% | 197.6% | -1.3% | **25** | **10** |
+| Strategy Inc | `MSTR` | 52.0 | 78.6 | -1100.1% | 3.4 | 209.9% | 3.1% | -12.6% | **25** | **25** |
 | Applied Optoelectronics, Inc. | `AAOI` | 4.3 | 4.0 | -6.8% | 10.1 | 398.5% | 137.8% | -40.7% | **10** | **25** |
 | Hyperliquid Strategies Inc | `PURR` | 104.1 | 92.4 | 6252.0% | 39.8 | -79.8% | 22.8% | — | **0** | **25** |
 | Circle Internet Group, Inc. | `CRCL` | 3.9 | 3.3 | 11.3% | 37.0 | -1.6% | 21.8% | 2.2% | **5** | **23** |
