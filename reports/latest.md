@@ -1,6 +1,6 @@
 # OKX Long / Short Fundamental Scanner
 
-**Updated:** 2026-12-20 22:31 UTC
+**Updated:** 2026-12-21 02:17 UTC
 **OKX stock/RWA perps discovered:** 72
 **Public companies with usable fundamentals:** 55
 
@@ -15,7 +15,6 @@
 | 5 | AST SpaceMobile, Inc. | ASTS | -0.0% | 17.6% | 8.8% | 80 | +7 | **87** | **CORE** | yes |
 | 6 | USA Rare Earth, Inc. | USAR | -0.0% | -20.2% | -10.1% | 86 | -8 | **78** | **CORE** | yes |
 | 7 | Okta, Inc. | OKTA | -0.0% | 14.5% | 7.3% | 61 | +6 | **67** | **WATCH** | yes |
-| 8 | IREN LIMITED | IREN | -0.0% | 17.6% | 8.8% | 55 | +7 | **62** | **WATCH** | yes |
 
 ## Final model + Price Timing — LONG
 
@@ -35,7 +34,7 @@
 | 12 | Applied Materials, Inc. | AMAT | -0.0% | 5.9% | 3.0% | 76 | -2 | **74** | **WATCH** | yes |
 | 13 | AXT Inc | AXT | -0.0% | 22.5% | 11.2% | 82 | -9 | **73** | **WATCH** | yes |
 | 14 | Western Digital Corporation | WDC | -0.0% | 20.1% | 10.1% | 80 | -8 | **72** | **WATCH** | yes |
-| 15 | XIAOMI-W | XIAOMI | 0.0% | -3.9% | -1.9% | 68 | +2 | **70** | **WATCH** | yes |
+| 15 | XIAOMI-W | XIAOMI | 1.2% | -2.7% | -0.7% | 68 | +1 | **69** | **WATCH** | yes |
 
 ## Top SHORT candidates — fundamentals only
 
@@ -68,7 +67,7 @@
 | 12 | Western Digital Corporation | `WDC-USDT-SWAP` | **75** | **WATCH** | 9.4 | 9.4 | 40.9% | 9.2 | 39.0% | 2.0% |
 | 13 | AXT Inc | `AXT-USDT-SWAP` | **75** | **WATCH** | 15.8 | 13.5 | 19.6% | 16.2 | 111.5% | 0.7% |
 | 14 | NVIDIA Corporation | `NVDA-USDT-SWAP` | **75** | **WATCH** | 9.4 | 9.3 | 66.1% | 8.5 | 71.5% | 2.3% |
-| 15 | XIAOMI-W | `XIAOMI-USDT-SWAP` | **70** | **WATCH** | 1.4 | 1.3 | 3.3% | 17.0 | 15.7% | -5.8% |
+| 15 | XIAOMI-W | `XIAOMI-USDT-SWAP` | **70** | **WATCH** | 1.5 | 1.3 | 3.3% | 17.2 | 15.7% | -5.7% |
 
 ## Combined model — LONG
 
@@ -118,7 +117,7 @@
 |---:|---|---|---:|---:|---:|---:|---:|---|---:|---|
 | 1 | Hyperliquid Strategies Inc | `PURR` | 3.4 | 39.8 | 1070.7% | -79.8% | 22.8% | decelerating | **80** | **CORE** |
 | 2 | Circle Internet Group, Inc. | `CRCL` | 27.5 | 37.0 | 34.6% | -1.6% | 21.8% | accelerating | **60** | **WATCH** |
-| 3 | Alphabet Inc. | `GOOGL` | 14.8 | 18.3 | 24.3% | -23.8% | 27.7% | accelerating | **50** | **WATCH** |
+| 3 | Alphabet Inc. | `GOOGL` | 14.6 | 18.3 | 25.5% | -23.8% | 27.7% | accelerating | **50** | **WATCH** |
 
 ## Analyst consensus (12-month price target) — most upside
 
@@ -127,8 +126,8 @@
 | 1 | Hyperliquid Strategies Inc | `PURR` | 8.16 | 22.50 | **175.7%** | 4 | USD |
 | 2 | Applied Optoelectronics, Inc. | `AAOI` | 35.40 | 97.00 | **174.0%** | 6 | USD |
 | 3 | Sandisk Corporation | `SNDK` | 92.32 | 220.45 | **138.8%** | 24 | USD |
-| 4 | SamsungElec | `SAMSUNG` | 178100.00 | 422388.88 | **137.2%** | 36 | KRW |
-| 5 | SK hynix | `SKHYNIX` | 1225000.00 | 2719844.80 | **122.0%** | 39 | KRW |
+| 4 | SamsungElec | `SAMSUNG` | 178800.00 | 422388.88 | **136.2%** | 36 | KRW |
+| 5 | SK hynix | `SKHYNIX` | 1218000.00 | 2719844.80 | **123.3%** | 39 | KRW |
 | 6 | Nebius Group N.V. | `NBIS` | 106.17 | 220.86 | **108.0%** | 22 | USD |
 | 7 | AXT Inc | `AXT` | 41.22 | 82.77 | **100.8%** | 7 | USD |
 | 8 | Circle Internet Group, Inc. | `CRCL` | 45.58 | 88.34 | **93.8%** | 26 | USD |
@@ -175,7 +174,7 @@ Price/target is from Yahoo Finance, in the underlying share quote currency; not 
 | Applied Materials, Inc. | `AMAT` | 7.5 | 7.4 | 32.9% | 13.2 | 27.9% | 20.7% | 0.9% | **75 WATCH** | **18** |
 | AXT Inc | `AXT` | 15.8 | 13.5 | 19.6% | 16.2 | 116.3% | 111.5% | 0.7% | **75 WATCH** | **28** |
 | Western Digital Corporation | `WDC` | 9.4 | 9.4 | 40.9% | 9.2 | 60.8% | 39.0% | 2.0% | **75 WATCH** | **18** |
-| XIAOMI-W | `XIAOMI` | 1.4 | 1.3 | 3.3% | 17.0 | 38.7% | 15.7% | -5.8% | **70 WATCH** | **10** |
+| XIAOMI-W | `XIAOMI` | 1.5 | 1.3 | 3.3% | 17.2 | 38.7% | 15.7% | -5.7% | **70 WATCH** | **10** |
 | Oracle Corporation | `ORCL` | 4.9 | 6.9 | 35.3% | 11.1 | 32.3% | 44.8% | -14.2% | **70 WATCH** | **10** |
 | Applovin Corporation | `APP` | 21.4 | 21.5 | 77.8% | 23.4 | 27.8% | 26.2% | 2.3% | **67 WATCH** | **18** |
 | Micron Technology, Inc. | `MU` | 5.0 | 4.6 | 79.7% | 3.9 | 14.2% | 13.0% | 5.2% | **65 WATCH** | **30** |
@@ -183,7 +182,6 @@ Price/target is from Yahoo Finance, in the underlying share quote currency; not 
 | Coherent Corp. | `COHR` | 7.3 | 7.7 | 14.1% | 18.6 | 52.4% | 39.5% | -2.9% | **60 WATCH** | **35** |
 | Apple Inc. | `AAPL` | 10.3 | 10.3 | 33.0% | 31.9 | 12.4% | 8.1% | 2.2% | **5** | **58** |
 | Coca-Cola Company (The) | `KO` | 7.9 | 8.4 | 32.2% | 26.4 | 5.3% | -3.3% | 1.1% | **0** | **58** |
-| IREN LIMITED | `IREN` | 8.7 | 18.3 | -72.9% | 52.5 | 113.0% | 211.3% | — | **0** | **55** |
 | Netflix, Inc. | `NFLX` | 5.1 | 5.3 | 31.3% | 16.4 | 4.8% | 10.6% | 10.1% | **35** | **50** |
 | Fluence Energy, Inc. | `FLNC` | 0.5 | 0.5 | -14.8% | -286.2 | 96.4% | 23.2% | -37.5% | **0** | **50** |
 | Meta Platforms, Inc. | `META` | 7.5 | 7.7 | 37.8% | 20.0 | 16.3% | 22.0% | 0.9% | **49** | **38** |
@@ -198,14 +196,15 @@ Price/target is from Yahoo Finance, in the underlying share quote currency; not 
 | Coinbase Global, Inc. | `COIN` | 4.6 | 4.2 | 0.1% | 37.6 | 938.3% | 23.5% | 14.8% | **40** | **5** |
 | Nebius Group N.V. | `NBIS` | 14.2 | 18.2 | -18.7% | -36.5 | -3930.8% | 286.2% | -65.6% | **0** | **40** |
 | CoreWeave, Inc. | `CRWV` | 3.2 | 9.4 | -0.5% | -34.6 | 30.1% | 107.7% | -62.9% | **0** | **40** |
-| SOFTBANK GROUP CORP | `SOFTBANK` | 2.9 | 6.4 | -6.3% | 14.3 | 174.5% | 5.9% | -4.3% | **0** | **40** |
+| SOFTBANK GROUP CORP | `SOFTBANK` | 3.1 | 6.4 | -6.3% | 15.4 | 174.5% | 5.9% | -4.0% | **0** | **40** |
+| IREN LIMITED | `IREN` | 8.7 | 18.3 | -72.9% | 31.5 | 113.0% | 211.3% | — | **0** | **35** |
 | SK hynix | `SKHYNIX` | 3.2 | 2.9 | 74.5% | 2.3 | 47.7% | 57.8% | — | **30** | **5** |
 | SK hynix | `SKHY` | 3.2 | 2.9 | 74.5% | 2.3 | 47.7% | 57.8% | — | **30** | **5** |
 | Alphabet Inc. | `GOOGL` | 7.4 | 7.2 | 33.3% | 18.3 | -23.8% | 27.7% | -0.0% | **5** | **30** |
 | Amazon.com, Inc. | `AMZN` | 3.6 | 3.8 | 13.1% | 24.2 | -16.4% | 15.9% | -1.2% | **0** | **30** |
 | Intel Corporation | `INTC` | 5.2 | 5.4 | 10.3% | 32.8 | 20.8% | 12.0% | 0.3% | **5** | **28** |
-| BitMine Immersion Technologies, | `BMNR` | 63.6 | 61.4 | -216.3% | 13.5 | 137.9% | 197.6% | -1.3% | **25** | **10** |
 | Strategy Inc | `MSTR` | 52.0 | 78.6 | -1100.1% | 3.4 | 209.9% | 3.1% | -12.6% | **25** | **25** |
+| BitMine Immersion Technologies, | `BMNR` | 63.6 | 61.4 | -216.3% | 13.5 | 137.9% | 197.6% | -1.3% | **25** | **10** |
 | Applied Optoelectronics, Inc. | `AAOI` | 4.3 | 4.0 | -6.8% | 10.1 | 398.5% | 137.8% | -40.7% | **10** | **25** |
 | Hyperliquid Strategies Inc | `PURR` | 104.1 | 92.4 | 6252.0% | 39.8 | -79.8% | 22.8% | — | **0** | **25** |
 | Circle Internet Group, Inc. | `CRCL` | 3.9 | 3.3 | 11.3% | 37.0 | -1.6% | 21.8% | 2.2% | **5** | **23** |
