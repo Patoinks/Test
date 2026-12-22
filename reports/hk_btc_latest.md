@@ -1,6 +1,6 @@
 # BTC ↔ Hong Kong Correlation Scanner
 
-**Updated:** 2026-12-21 20:17 UTC
+**Updated:** 2026-12-22 02:43 UTC
 
 Purpose: test whether Bitcoin weakness is associated with Hong Kong market weakness,
 without mixing ordinary intraday co-movement with the overnight period when HKEX is closed.
@@ -9,9 +9,9 @@ without mixing ordinary intraday co-movement with the overnight period when HKEX
 
 | Asset | Same 5m corr | Best BTC lead | Best corr | BTC -0.25%/5m events | HK down hit-rate | Avg HK return on BTC drop | Overnight corr | BTC-down -> negative open | Avg opening gap when BTC down |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Hang Seng Index | +0.20 | 0m | +0.20 | 164 | 62% | -0.02% | +0.30 | 62% | -0.45% |
-| Hang Seng TECH | +0.24 | 0m | +0.24 | 164 | 60% | -0.06% | +0.38 | 69% | -0.67% |
-| Xiaomi | +0.12 | 0m | +0.12 | 153 | 57% | -0.04% | +0.27 | 54% | -0.27% |
+| Hang Seng Index | +0.20 | 0m | +0.20 | 164 | 62% | -0.02% | +0.30 | 65% | -0.46% |
+| Hang Seng TECH | +0.24 | 0m | +0.24 | 164 | 60% | -0.06% | +0.38 | 73% | -0.70% |
+| Xiaomi | +0.12 | 0m | +0.12 | 153 | 57% | -0.04% | +0.28 | 58% | -0.30% |
 
 ## BTC lead / lag detail
 
@@ -19,21 +19,21 @@ without mixing ordinary intraday co-movement with the overnight period when HKEX
 
 | Asset | BTC lead | Correlation | Samples |
 |---|---:|---:|---:|
-| Hang Seng Index | 0m | +0.20 | 2856 |
-| Hang Seng Index | 5m | +0.00 | 2856 |
-| Hang Seng Index | 15m | -0.02 | 2856 |
-| Hang Seng Index | 30m | +0.00 | 2856 |
-| Hang Seng Index | 60m | -0.03 | 2856 |
-| Hang Seng TECH | 0m | +0.24 | 2856 |
-| Hang Seng TECH | 5m | -0.00 | 2856 |
-| Hang Seng TECH | 15m | -0.02 | 2856 |
-| Hang Seng TECH | 30m | +0.02 | 2856 |
-| Hang Seng TECH | 60m | -0.02 | 2856 |
-| Xiaomi | 0m | +0.12 | 2688 |
-| Xiaomi | 5m | +0.00 | 2688 |
-| Xiaomi | 15m | +0.02 | 2688 |
-| Xiaomi | 30m | +0.00 | 2688 |
-| Xiaomi | 60m | -0.01 | 2688 |
+| Hang Seng Index | 0m | +0.20 | 2799 |
+| Hang Seng Index | 5m | -0.00 | 2799 |
+| Hang Seng Index | 15m | -0.02 | 2799 |
+| Hang Seng Index | 30m | +0.01 | 2799 |
+| Hang Seng Index | 60m | -0.03 | 2799 |
+| Hang Seng TECH | 0m | +0.24 | 2799 |
+| Hang Seng TECH | 5m | -0.00 | 2799 |
+| Hang Seng TECH | 15m | -0.02 | 2799 |
+| Hang Seng TECH | 30m | +0.02 | 2799 |
+| Hang Seng TECH | 60m | -0.03 | 2799 |
+| Xiaomi | 0m | +0.12 | 2635 |
+| Xiaomi | 5m | +0.00 | 2635 |
+| Xiaomi | 15m | +0.01 | 2635 |
+| Xiaomi | 30m | +0.00 | 2635 |
+| Xiaomi | 60m | -0.02 | 2635 |
 
 ## Method
 
