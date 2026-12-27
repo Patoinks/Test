@@ -2,7 +2,7 @@
 
 Hourly scanner restricted to public companies exposed by the **OKX EEA TradFi / Stock Perpetual API universe**.
 
-**Last scan:** 2026-12-27 15:25 UTC  
+**Last scan:** 2026-12-27 20:43 UTC  
 **Availability scope:** user-confirmed OKX EEA Stock Futures / X-Perp  
 **OKX stock/ETF markets in configured universe:** 72  
 **Public companies analysed:** 55  
@@ -95,7 +95,7 @@ Weighted score: **70% fundamental + 30% P/E trend**.
 |---:|---|---|---:|---:|---:|---:|---:|---|---:|---|
 | 1 | Marvell Technology, Inc. | `MRVL` | 100.4 | 18.6 | -81.5% | 99.5% | 80.1% | accelerating | **100** | **CORE** |
 | 2 | AXT Inc | `AXT` | 71.9 | 13.8 | -80.8% | 116.3% | 111.5% | decelerating | **100** | **CORE** |
-| 3 | Advanced Micro Devices, Inc. | `AMD` | 102.8 | 27.3 | -73.4% | 118.1% | 83.7% | accelerating | **100** | **CORE** |
+| 3 | Advanced Micro Devices, Inc. | `AMD` | 102.8 | 27.3 | -73.5% | 118.1% | 83.7% | accelerating | **100** | **CORE** |
 | 4 | Credo Technology Group Holding  | `CRDO` | 29.6 | 9.5 | -67.8% | 56.5% | 57.8% | decelerating | **100** | **CORE** |
 | 5 | Broadcom Inc. | `AVGO` | 42.8 | 12.9 | -69.8% | 56.0% | 56.5% | decelerating | **100** | **CORE** |
 | 6 | Coherent Corp. | `COHR` | 53.3 | 16.3 | -69.4% | 52.4% | 39.5% | decelerating | **100** | **CORE** |
@@ -224,8 +224,8 @@ Price/target uses the underlying Yahoo Finance share quote, not the OKX derivati
 | Alphabet Inc. | `GOOGL` | 7.6 | 7.4 | 33.3% | 18.9 | -23.6% | 27.9% | -0.0% | **5** | **30** |
 | Amazon.com, Inc. | `AMZN` | 3.7 | 4.0 | 13.1% | 25.1 | -16.4% | 15.9% | -1.2% | **0** | **30** |
 | Intel Corporation | `INTC` | 5.1 | 5.3 | 10.3% | 31.8 | 20.8% | 12.0% | 0.3% | **5** | **28** |
-| Strategy Inc | `MSTR` | 58.0 | 84.3 | -1100.1% | 3.8 | 209.9% | 3.1% | -11.3% | **25** | **25** |
 | BitMine Immersion Technologies, | `BMNR` | 68.8 | 66.6 | -216.3% | 14.6 | 137.9% | 197.6% | -1.2% | **25** | **10** |
+| Strategy Inc | `MSTR` | 58.0 | 84.3 | -1100.1% | 3.8 | 209.9% | 3.1% | -11.3% | **25** | **25** |
 | Applied Optoelectronics, Inc. | `AAOI` | 3.9 | 3.6 | -6.8% | 9.2 | 398.5% | 137.8% | -44.8% | **10** | **25** |
 | Hyperliquid Strategies Inc | `PURR` | 107.9 | 96.2 | 6252.0% | 41.3 | -79.8% | 22.8% | — | **0** | **25 WATCH** |
 | Circle Internet Group, Inc. | `CRCL` | 4.1 | 3.5 | 11.3% | 38.8 | -2.8% | 21.2% | 2.1% | **5** | **23** |
