@@ -1,6 +1,6 @@
 # OKX Long / Short Fundamental Scanner
 
-**Updated:** 2026-12-27 00:54 UTC
+**Updated:** 2026-12-27 07:21 UTC
 **OKX stock/RWA perps discovered:** 72
 **Public companies with usable fundamentals:** 55
 
@@ -202,8 +202,8 @@ Price/target is from Yahoo Finance, in the underlying share quote currency; not 
 | Alphabet Inc. | `GOOGL` | 7.6 | 7.4 | 33.3% | 18.9 | -23.6% | 27.9% | -0.0% | **5** | **30** |
 | Amazon.com, Inc. | `AMZN` | 3.7 | 4.0 | 13.1% | 25.1 | -16.4% | 15.9% | -1.2% | **0** | **30** |
 | Intel Corporation | `INTC` | 5.1 | 5.3 | 10.3% | 31.8 | 20.8% | 12.0% | 0.3% | **5** | **28** |
-| Strategy Inc | `MSTR` | 58.0 | 84.3 | -1100.1% | 3.8 | 209.9% | 3.1% | -11.3% | **25** | **25** |
 | BitMine Immersion Technologies, | `BMNR` | 68.8 | 66.6 | -216.3% | 14.6 | 137.9% | 197.6% | -1.2% | **25** | **10** |
+| Strategy Inc | `MSTR` | 58.0 | 84.3 | -1100.1% | 3.8 | 209.9% | 3.1% | -11.3% | **25** | **25** |
 | Applied Optoelectronics, Inc. | `AAOI` | 3.9 | 3.6 | -6.8% | 9.2 | 398.5% | 137.8% | -44.8% | **10** | **25** |
 | Hyperliquid Strategies Inc | `PURR` | 107.9 | 96.2 | 6252.0% | 41.3 | -79.8% | 22.8% | — | **0** | **25 WATCH** |
 | Circle Internet Group, Inc. | `CRCL` | 4.1 | 3.5 | 11.3% | 33.8 | -2.8% | 21.2% | 2.1% | **5** | **23** |
