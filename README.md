@@ -2,7 +2,7 @@
 
 Hourly scanner restricted to public companies exposed by the **OKX EEA TradFi / Stock Perpetual API universe**.
 
-**Last scan:** 2026-12-27 20:43 UTC  
+**Last scan:** 2026-12-28 01:18 UTC  
 **Availability scope:** user-confirmed OKX EEA Stock Futures / X-Perp  
 **OKX stock/ETF markets in configured universe:** 72  
 **Public companies analysed:** 55  
@@ -146,9 +146,9 @@ Weighted score: **70% fundamental + 30% P/E trend**.
 |---:|---|---|---:|---:|---:|---:|---|
 | 1 | Hyperliquid Strategies Inc | `PURR` | 8.46 | 22.50 | **166.0%** | 4 | USD |
 | 2 | Sandisk Corporation | `SNDK` | 87.46 | 220.45 | **152.1%** | 24 | USD |
-| 3 | AXT Inc | `AXT` | 35.21 | 82.77 | **135.1%** | 7 | USD |
-| 4 | SK hynix | `SKHYNIX` | 1178000.00 | 2719844.80 | **130.9%** | 39 | KRW |
-| 5 | SamsungElec | `SAMSUNG` | 183700.00 | 422388.88 | **129.9%** | 36 | KRW |
+| 3 | SK hynix | `SKHYNIX` | 1155000.00 | 2719844.80 | **135.5%** | 39 | KRW |
+| 4 | AXT Inc | `AXT` | 35.21 | 82.77 | **135.1%** | 7 | USD |
+| 5 | SamsungElec | `SAMSUNG` | 181200.00 | 422388.88 | **133.1%** | 36 | KRW |
 | 6 | Nebius Group N.V. | `NBIS` | 95.17 | 218.27 | **129.4%** | 22 | USD |
 | 7 | Credo Technology Group Holding  | `CRDO` | 94.15 | 197.01 | **109.3%** | 21 | USD |
 | 8 | AST SpaceMobile, Inc. | `ASTS` | 27.83 | 53.32 | **91.6%** | 13 | USD |
@@ -196,7 +196,7 @@ Price/target uses the underlying Yahoo Finance share quote, not the OKX derivati
 | Applied Materials, Inc. | `AMAT` | 6.8 | 6.7 | 32.9% | 12.0 | 27.9% | 20.7% | 1.0% | **75 WATCH** | **18** |
 | Western Digital Corporation | `WDC` | 9.3 | 9.3 | 40.9% | 9.1 | 60.8% | 39.0% | 2.0% | **75 WATCH** | **18** |
 | Oracle Corporation | `ORCL` | 4.8 | 6.9 | 35.3% | 11.0 | 32.5% | 45.0% | -14.3% | **70 WATCH** | **10** |
-| XIAOMI-W | `XIAOMI` | 1.5 | 1.4 | 3.3% | 17.7 | 38.7% | 15.7% | -5.6% | **70 WATCH** | **10** |
+| XIAOMI-W | `XIAOMI` | 1.5 | 1.4 | 3.3% | 17.6 | 38.7% | 15.7% | -5.6% | **70 WATCH** | **10** |
 | Applovin Corporation | `APP` | 22.0 | 22.1 | 77.8% | 23.4 | 27.8% | 26.5% | 2.2% | **67 WATCH** | **18** |
 | Micron Technology, Inc. | `MU` | 4.7 | 4.3 | 79.7% | 3.7 | 14.2% | 13.4% | 5.5% | **65 WATCH** | **30** |
 | Tesla, Inc. | `TSLA` | 15.0 | 14.7 | 3.4% | 182.2 | 25.1% | 14.5% | 0.3% | **30** | **63** |
@@ -210,22 +210,22 @@ Price/target uses the underlying Yahoo Finance share quote, not the OKX derivati
 | Bloom Energy Corporation | `BE` | 16.4 | 16.5 | 14.3% | 39.4 | 64.8% | 60.4% | -0.0% | **45** | **35** |
 | Dell Technologies Inc. | `DELL` | 1.3 | 1.4 | 11.3% | 10.6 | 8.0% | 21.8% | 2.2% | **45** | **38** |
 | Adobe Inc. | `ADBE` | 3.1 | 3.1 | 35.4% | 6.8 | 9.9% | 5.0% | — | **45** | **30** |
-| SamsungElec | `SAMSUNG` | 2.0 | 1.7 | 46.1% | 2.4 | 58.8% | 38.4% | 9.9% | **45** | **10** |
+| SamsungElec | `SAMSUNG` | 2.0 | 1.7 | 46.1% | 2.4 | 58.8% | 38.4% | 10.0% | **45** | **10** |
 | Super Micro Computer, Inc. | `SMCI` | 0.3 | 0.5 | 8.3% | 4.0 | 7.0% | 11.7% | -44.9% | **35** | **45** |
 | Arm Holdings plc | `ARM` | 36.2 | 35.6 | 17.0% | 59.7 | 36.7% | 37.3% | 0.6% | **43** | **33** |
 | Lumentum Holdings Inc. | `LITE` | 15.3 | 15.2 | 23.4% | 15.7 | 60.2% | 58.9% | 0.2% | **10** | **43** |
 | Nebius Group N.V. | `NBIS` | 12.7 | 16.7 | -18.7% | -32.7 | -6713.0% | 288.1% | -73.1% | **0** | **40** |
 | CoreWeave, Inc. | `CRWV` | 3.2 | 9.5 | -0.5% | -35.1 | 29.7% | 107.3% | -61.2% | **0** | **40** |
-| SOFTBANK GROUP CORP | `SOFTBANK` | 3.0 | 6.6 | -6.3% | 15.0 | 174.5% | 5.9% | -4.1% | **0** | **40** |
+| SOFTBANK GROUP CORP | `SOFTBANK` | 3.1 | 6.6 | -6.3% | 15.1 | 174.5% | 5.9% | -4.1% | **0** | **40** |
 | Coinbase Global, Inc. | `COIN` | 4.9 | 4.6 | 0.1% | 40.8 | 872.3% | 22.0% | 13.7% | **35** | **25** |
 | IREN LIMITED | `IREN` | 8.4 | 18.0 | -72.9% | 30.5 | 113.0% | 211.3% | — | **0** | **35** |
-| SK hynix | `SKHYNIX` | 3.1 | 2.8 | 74.5% | 2.2 | 47.7% | 57.8% | — | **30** | **5** |
-| SK hynix | `SKHY` | 3.1 | 2.8 | 74.5% | 2.2 | 47.7% | 57.8% | — | **30** | **5** |
+| SK hynix | `SKHYNIX` | 3.0 | 2.8 | 74.5% | 2.2 | 47.7% | 57.8% | — | **30** | **5** |
+| SK hynix | `SKHY` | 3.0 | 2.8 | 74.5% | 2.2 | 47.7% | 57.8% | — | **30** | **5** |
 | Alphabet Inc. | `GOOGL` | 7.6 | 7.4 | 33.3% | 18.9 | -23.6% | 27.9% | -0.0% | **5** | **30** |
 | Amazon.com, Inc. | `AMZN` | 3.7 | 4.0 | 13.1% | 25.1 | -16.4% | 15.9% | -1.2% | **0** | **30** |
 | Intel Corporation | `INTC` | 5.1 | 5.3 | 10.3% | 31.8 | 20.8% | 12.0% | 0.3% | **5** | **28** |
-| BitMine Immersion Technologies, | `BMNR` | 68.8 | 66.6 | -216.3% | 14.6 | 137.9% | 197.6% | -1.2% | **25** | **10** |
 | Strategy Inc | `MSTR` | 58.0 | 84.3 | -1100.1% | 3.8 | 209.9% | 3.1% | -11.3% | **25** | **25** |
+| BitMine Immersion Technologies, | `BMNR` | 68.8 | 66.6 | -216.3% | 14.6 | 137.9% | 197.6% | -1.2% | **25** | **10** |
 | Applied Optoelectronics, Inc. | `AAOI` | 3.9 | 3.6 | -6.8% | 9.2 | 398.5% | 137.8% | -44.8% | **10** | **25** |
 | Hyperliquid Strategies Inc | `PURR` | 107.9 | 96.2 | 6252.0% | 41.3 | -79.8% | 22.8% | — | **0** | **25 WATCH** |
 | Circle Internet Group, Inc. | `CRCL` | 4.1 | 3.5 | 11.3% | 38.8 | -2.8% | 21.2% | 2.1% | **5** | **23** |
