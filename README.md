@@ -2,7 +2,7 @@
 
 Hourly scanner restricted to public companies exposed by the **OKX EEA TradFi / Stock Perpetual API universe**.
 
-**Last scan:** 2027-01-01 02:49 UTC  
+**Last scan:** 2027-01-01 11:21 UTC  
 **Availability scope:** user-confirmed OKX EEA Stock Futures / X-Perp  
 **OKX stock/ETF markets in configured universe:** 72  
 **Public companies analysed:** 55  
@@ -35,28 +35,28 @@ The final ranking adds entry timing without allowing price momentum to create a 
 
 | Rank | Company | OKX | 24h | 7d | 50/50 move | Base LONG | Timing adj. | Final | Signal | Prev. LONG? |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---|---|
-| 1 | Marvell Technology, Inc. | MRVL | -1.5% | -3.2% | -2.3% | 90 | +2 | **92** | **CORE** | yes |
-| 2 | Taiwan Semiconductor Manufactur | TSM | -0.7% | -2.6% | -1.6% | 88 | +1 | **89** | **CORE** | yes |
-| 3 | AXT Inc | AXT | -5.1% | -13.0% | -9.0% | 82 | +7 | **89** | **CORE** | yes |
-| 4 | QUALCOMM Incorporated | QCOM | -1.3% | -4.0% | -2.7% | 85 | +2 | **87** | **CORE** | yes |
-| 5 | Advanced Micro Devices, Inc. | AMD | -1.4% | -3.1% | -2.2% | 84 | +2 | **86** | **CORE** | yes |
-| 6 | Credo Technology Group Holding  | CRDO | -0.6% | -6.9% | -3.7% | 82 | +3 | **85** | **CORE** | yes |
-| 7 | Sandisk Corporation | SNDK | -2.1% | -4.2% | -3.1% | 82 | +3 | **85** | **CORE** | yes |
-| 8 | Broadcom Inc. | AVGO | -1.7% | -2.9% | -2.3% | 82 | +2 | **84** | **CORE** | yes |
-| 9 | Robinhood Markets, Inc. | HOOD | -0.5% | -8.7% | -4.6% | 80 | +4 | **84** | **CORE** | yes |
-| 10 | NVIDIA Corporation | NVDA | -1.3% | -4.9% | -3.1% | 80 | +3 | **83** | **CORE** | yes |
+| 1 | Marvell Technology, Inc. | MRVL | 0.0% | -3.2% | -1.6% | 90 | +1 | **91** | **CORE** | yes |
+| 2 | Taiwan Semiconductor Manufactur | TSM | 0.0% | -2.6% | -1.3% | 88 | +1 | **89** | **CORE** | yes |
+| 3 | QUALCOMM Incorporated | QCOM | 0.0% | -4.0% | -2.0% | 85 | +2 | **87** | **CORE** | yes |
+| 4 | AXT Inc | AXT | 0.0% | -13.0% | -6.5% | 82 | +5 | **87** | **CORE** | yes |
+| 5 | Advanced Micro Devices, Inc. | AMD | 0.0% | -3.1% | -1.5% | 84 | +1 | **85** | **CORE** | yes |
+| 6 | Credo Technology Group Holding  | CRDO | -0.0% | -6.9% | -3.4% | 82 | +3 | **85** | **CORE** | yes |
+| 7 | Sandisk Corporation | SNDK | 0.0% | -4.2% | -2.1% | 82 | +2 | **84** | **CORE** | yes |
+| 8 | Broadcom Inc. | AVGO | -0.0% | -2.9% | -1.4% | 82 | +1 | **83** | **CORE** | yes |
+| 9 | Robinhood Markets, Inc. | HOOD | 0.0% | -8.7% | -4.4% | 80 | +3 | **83** | **CORE** | yes |
+| 10 | NVIDIA Corporation | NVDA | -0.0% | -4.9% | -2.5% | 80 | +2 | **82** | **CORE** | yes |
 
 ## Final model + Price Timing — SHORT
 
 | Rank | Company | OKX | 24h | 7d | 50/50 move | Base SHORT | Timing adj. | Final | Signal | Prev. SHORT? |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---|---|
-| 1 | Moderna, Inc. | MRNA | -1.9% | 1.7% | -0.1% | 100 | +0 | **100** | **CORE** | yes |
-| 2 | Rocket Lab Corporation | RKLB | -2.8% | -8.0% | -5.4% | 100 | -4 | **96** | **CORE** | yes |
-| 3 | USA Rare Earth, Inc. | USAR | -2.7% | 5.8% | 1.6% | 86 | +1 | **87** | **CORE** | yes |
-| 4 | IonQ, Inc. | IONQ | -4.2% | 4.7% | 0.3% | 79 | +0 | **79** | **CORE** | yes |
-| 5 | AST SpaceMobile, Inc. | ASTS | -1.4% | -10.8% | -6.1% | 80 | -5 | **75** | **CORE** | yes |
-| 6 | Okta, Inc. | OKTA | -2.0% | 8.0% | 3.0% | 67 | +2 | **69** | **WATCH** | yes |
-| 7 | Cerebras Systems Inc. | CBRS | -2.6% | -15.3% | -9.0% | 75 | -7 | **68** | **WATCH** | yes |
+| 1 | Moderna, Inc. | MRNA | 0.0% | 1.7% | 0.8% | 100 | +1 | **100** | **CORE** | yes |
+| 2 | Rocket Lab Corporation | RKLB | -0.0% | -8.0% | -4.0% | 100 | -3 | **97** | **CORE** | yes |
+| 3 | USA Rare Earth, Inc. | USAR | 0.0% | 5.8% | 2.9% | 86 | +2 | **88** | **CORE** | yes |
+| 4 | IonQ, Inc. | IONQ | -0.0% | 4.7% | 2.4% | 79 | +2 | **81** | **CORE** | yes |
+| 5 | AST SpaceMobile, Inc. | ASTS | 0.0% | -10.8% | -5.4% | 80 | -4 | **76** | **CORE** | yes |
+| 6 | Okta, Inc. | OKTA | -0.0% | 8.0% | 4.0% | 67 | +3 | **70** | **WATCH** | yes |
+| 7 | Cerebras Systems Inc. | CBRS | -0.0% | -15.3% | -7.7% | 75 | -6 | **69** | **WATCH** | yes |
 
 ## Combined model — LONG
 
@@ -120,7 +120,7 @@ Weighted score: **70% fundamental + 30% P/E trend**.
 | 2 | Moderna, Inc. | `MRNA-USDT-SWAP` | **100** | **CORE** | 40.9 | 40.5 | -80.8% | -60.9 | 12.2% | -0.6% |
 | 3 | Okta, Inc. | `OKTA-USDT-SWAP` | **88** | **CORE** | 13.8 | 13.1 | 10.0% | 55.9 | 11.1% | 2.4% |
 | 4 | USA Rare Earth, Inc. | `USAR-USDT-SWAP` | **86** | **CORE** | 149.8 | 123.8 | -984.3% | -10.4 | 653.3% | -10.6% |
-| 5 | AST SpaceMobile, Inc. | `ASTS-USDT-SWAP` | **80** | **WATCH** | 69.6 | 64.5 | -393.3% | -16.4 | 239.6% | -19.0% |
+| 5 | AST SpaceMobile, Inc. | `ASTS-USDT-SWAP` | **80** | **WATCH** | 69.6 | 64.5 | -393.3% | -16.5 | 239.6% | -19.0% |
 | 6 | IonQ, Inc. | `IONQ-USDT-SWAP` | **79** | **WATCH** | 39.5 | 34.6 | -306.3% | -22.6 | 71.5% | -0.8% |
 | 7 | Cerebras Systems Inc. | `CBRS-USDT-SWAP` | **75** | **WATCH** | 35.7 | 27.9 | -99.3% | 59.3 | 213.4% | — |
 | 8 | Tesla, Inc. | `TSLA-USDT-SWAP` | **63** | **WATCH** | 14.9 | 14.6 | 3.4% | 180.5 | 14.5% | 0.3% |
@@ -182,7 +182,7 @@ Price/target uses the underlying Yahoo Finance share quote, not the OKX derivati
 | USA Rare Earth, Inc. | `USAR` | 149.8 | 123.8 | -984.3% | -10.4 | 42.8% | 653.3% | -10.6% | **0** | **86 CORE** |
 | Marvell Technology, Inc. | `MRVL` | 13.3 | 13.1 | 18.0% | 18.0 | 99.5% | 80.1% | 1.1% | **85 WATCH** | **13** |
 | Sandisk Corporation | `SNDK` | 3.3 | 3.1 | 72.7% | 2.4 | 24.9% | 22.6% | 11.8% | **82 CORE** | **10** |
-| AST SpaceMobile, Inc. | `ASTS` | 69.6 | 64.5 | -393.3% | -16.4 | 22.8% | 239.6% | -19.0% | **0** | **80 WATCH** |
+| AST SpaceMobile, Inc. | `ASTS` | 69.6 | 64.5 | -393.3% | -16.5 | 22.8% | 239.6% | -19.0% | **0** | **80 WATCH** |
 | IonQ, Inc. | `IONQ` | 39.5 | 34.6 | -306.3% | -22.6 | -40.1% | 71.5% | -0.8% | **0** | **79 WATCH** |
 | Advanced Micro Devices, Inc. | `AMD` | 17.0 | 16.7 | 17.8% | 26.4 | 118.3% | 83.7% | 1.0% | **77 WATCH** | **13** |
 | Robinhood Markets, Inc. | `HOOD` | 12.4 | 12.0 | 45.7% | 22.1 | 39.6% | 28.4% | — | **77 WATCH** | **0** |
