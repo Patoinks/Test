@@ -1,6 +1,6 @@
 # BTC ↔ Hong Kong Correlation Scanner
 
-**Updated:** 2027-01-01 19:58 UTC
+**Updated:** 2027-01-02 01:15 UTC
 
 Purpose: test whether Bitcoin weakness is associated with Hong Kong market weakness,
 without mixing ordinary intraday co-movement with the overnight period when HKEX is closed.
@@ -11,7 +11,7 @@ without mixing ordinary intraday co-movement with the overnight period when HKEX
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | Hang Seng Index | +0.20 | 0m | +0.20 | 186 | 62% | -0.03% | +0.33 | 72% | -0.53% |
 | Hang Seng TECH | +0.24 | 0m | +0.24 | 186 | 62% | -0.07% | +0.35 | 76% | -0.74% |
-| Xiaomi | +0.13 | 0m | +0.13 | 174 | 57% | -0.05% | +0.29 | 68% | -0.49% |
+| Xiaomi | +0.13 | 0m | +0.13 | 174 | 57% | -0.05% | +0.30 | 68% | -0.49% |
 
 ## BTC lead / lag detail
 
@@ -19,21 +19,21 @@ without mixing ordinary intraday co-movement with the overnight period when HKEX
 
 | Asset | BTC lead | Correlation | Samples |
 |---|---:|---:|---:|
-| Hang Seng Index | 0m | +0.20 | 2780 |
-| Hang Seng Index | 5m | -0.00 | 2780 |
-| Hang Seng Index | 15m | -0.02 | 2780 |
-| Hang Seng Index | 30m | -0.01 | 2780 |
-| Hang Seng Index | 60m | -0.03 | 2780 |
-| Hang Seng TECH | 0m | +0.24 | 2780 |
-| Hang Seng TECH | 5m | -0.01 | 2780 |
-| Hang Seng TECH | 15m | -0.02 | 2780 |
-| Hang Seng TECH | 30m | -0.00 | 2780 |
-| Hang Seng TECH | 60m | -0.03 | 2780 |
-| Xiaomi | 0m | +0.13 | 2618 |
-| Xiaomi | 5m | +0.00 | 2618 |
-| Xiaomi | 15m | +0.01 | 2618 |
-| Xiaomi | 30m | -0.01 | 2618 |
-| Xiaomi | 60m | -0.01 | 2618 |
+| Hang Seng Index | 0m | +0.20 | 2712 |
+| Hang Seng Index | 5m | -0.01 | 2712 |
+| Hang Seng Index | 15m | -0.02 | 2712 |
+| Hang Seng Index | 30m | -0.01 | 2712 |
+| Hang Seng Index | 60m | -0.03 | 2712 |
+| Hang Seng TECH | 0m | +0.24 | 2712 |
+| Hang Seng TECH | 5m | -0.01 | 2712 |
+| Hang Seng TECH | 15m | -0.02 | 2712 |
+| Hang Seng TECH | 30m | -0.01 | 2712 |
+| Hang Seng TECH | 60m | -0.03 | 2712 |
+| Xiaomi | 0m | +0.13 | 2554 |
+| Xiaomi | 5m | +0.00 | 2554 |
+| Xiaomi | 15m | +0.01 | 2554 |
+| Xiaomi | 30m | -0.01 | 2554 |
+| Xiaomi | 60m | -0.01 | 2554 |
 
 ## Method
 
