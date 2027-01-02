@@ -2,7 +2,7 @@
 
 Hourly scanner restricted to public companies exposed by the **OKX EEA TradFi / Stock Perpetual API universe**.
 
-**Last scan:** 2027-01-02 01:15 UTC  
+**Last scan:** 2027-01-02 07:53 UTC  
 **Availability scope:** user-confirmed OKX EEA Stock Futures / X-Perp  
 **OKX stock/ETF markets in configured universe:** 72  
 **Public companies analysed:** 55  
@@ -117,7 +117,7 @@ Weighted score: **70% fundamental + 30% P/E trend**.
 | Rank | Company | OKX market | SHORT score | Signal | P/S | EV/S | Op margin | Fwd P/E | Rev +1y | FCF yield |
 |---:|---|---|---:|---|---:|---:|---:|---:|---:|---:|
 | 1 | Rocket Lab Corporation | `RKLB-USDT-SWAP` | **100** | **WATCH** | 39.6 | 32.1 | -27.6% | 725.8 | 36.4% | -0.6% |
-| 2 | Moderna, Inc. | `MRNA-USDT-SWAP` | **100** | **CORE** | 40.9 | 40.5 | -80.8% | -60.9 | 12.2% | -0.6% |
+| 2 | Moderna, Inc. | `MRNA-USDT-SWAP` | **100** | **CORE** | 40.9 | 40.5 | -80.8% | -62.7 | 12.2% | -0.6% |
 | 3 | Okta, Inc. | `OKTA-USDT-SWAP` | **88** | **CORE** | 13.8 | 13.1 | 10.0% | 55.9 | 11.1% | 2.4% |
 | 4 | USA Rare Earth, Inc. | `USAR-USDT-SWAP` | **86** | **CORE** | 149.8 | 123.8 | -984.3% | -10.4 | 653.3% | -10.6% |
 | 5 | AST SpaceMobile, Inc. | `ASTS-USDT-SWAP` | **80** | **WATCH** | 69.6 | 64.5 | -393.3% | -16.5 | 239.6% | -19.0% |
@@ -175,7 +175,7 @@ Price/target uses the underlying Yahoo Finance share quote, not the OKX derivati
 | Company | OKX | P/S | EV/S | Op margin | Fwd P/E | EPS +1y | Rev +1y | FCF yield | LONG | SHORT |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | QUALCOMM Incorporated | `QCOM` | 3.9 | 4.1 | 20.8% | 13.0 | 26.3% | 15.4% | 5.4% | **100 CORE** | **0** |
-| Moderna, Inc. | `MRNA` | 40.9 | 40.5 | -80.8% | -60.9 | 39.9% | 12.2% | -0.6% | **0** | **100 CORE** |
+| Moderna, Inc. | `MRNA` | 40.9 | 40.5 | -80.8% | -62.7 | 39.9% | 12.2% | -0.6% | **0** | **100 CORE** |
 | Rocket Lab Corporation | `RKLB` | 39.6 | 32.1 | -27.6% | 725.8 | 77.3% | 36.4% | -0.6% | **0** | **100 WATCH** |
 | Sandisk Corporation | `SNDK` | 3.3 | 3.1 | 72.7% | 2.4 | 25.0% | 22.7% | 11.8% | **90 CORE** | **10** |
 | Taiwan Semiconductor Manufactur | `TSM` | 0.4 | 2.3 | 58.0% | 14.5 | 33.7% | 38.1% | 59.3% | **90 CORE** | **10** |
@@ -224,8 +224,8 @@ Price/target uses the underlying Yahoo Finance share quote, not the OKX derivati
 | Alphabet Inc. | `GOOGL` | 7.3 | 7.1 | 33.3% | 18.2 | -23.6% | 28.1% | -0.0% | **5** | **30** |
 | Amazon.com, Inc. | `AMZN` | 3.7 | 3.9 | 13.1% | 24.7 | -16.4% | 15.9% | -1.2% | **0** | **30** |
 | Intel Corporation | `INTC` | 4.9 | 5.1 | 10.3% | 30.9 | 20.8% | 12.0% | 0.3% | **5** | **28** |
-| BitMine Immersion Technologies, | `BMNR` | 63.8 | 61.6 | -216.3% | 13.5 | 137.9% | 197.6% | -1.3% | **25** | **10** |
 | Strategy Inc | `MSTR` | 57.0 | 82.8 | -1100.1% | 3.7 | 209.9% | 3.1% | -11.5% | **25** | **25** |
+| BitMine Immersion Technologies, | `BMNR` | 63.8 | 61.6 | -216.3% | 13.5 | 137.9% | 197.6% | -1.3% | **25** | **10** |
 | Applied Optoelectronics, Inc. | `AAOI` | 3.5 | 3.2 | -6.8% | 8.3 | 398.5% | 137.8% | -49.5% | **10** | **25** |
 | Hyperliquid Strategies Inc | `PURR` | 101.6 | 89.8 | 6252.0% | 38.8 | -79.8% | 22.8% | — | **0** | **25** |
 | Circle Internet Group, Inc. | `CRCL` | 3.7 | 3.2 | 11.3% | 35.6 | -3.7% | 20.3% | 2.3% | **5** | **23** |
